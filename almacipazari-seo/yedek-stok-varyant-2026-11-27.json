@@ -1,0 +1,17 @@
+{
+ "not": "Stok ve varyant değişikliği öncesi yedek, 2026-11-27. Konum: Almacı (gid://shopify/Location/97996603692).",
+ "urunler": [
+  {"urun": "Köy Leblebisi", "id": "gid://shopify/Product/10251324916012", "secenek": "Title / Default Title",
+   "varyantlar": [{"id": "gid://shopify/ProductVariant/52740992467244", "baslik": "Default Title", "fiyat": "500.00", "stok": -2, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/54799227650348"}]},
+  {"urun": "Nar Sirkesi", "id": "gid://shopify/Product/10251325702444",
+   "varyantlar": [{"id": "gid://shopify/ProductVariant/52740994466092", "fiyat": "400.00", "stok": 0, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/54799229649196"}]},
+  {"urun": "Salata Baharatı", "id": "gid://shopify/Product/10251325800748", "secenek": "Miktar",
+   "varyantlar": [
+    {"id": "gid://shopify/ProductVariant/67630296695084", "baslik": "1 Kg", "fiyat": "1200.00", "stok": 0, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/69610577428780"},
+    {"id": "gid://shopify/ProductVariant/67630296727852", "baslik": "500 Gr", "fiyat": "600.00", "stok": -1, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/69610577461548"},
+    {"id": "gid://shopify/ProductVariant/67630296760620", "baslik": "250 Gr", "fiyat": "350.00", "stok": -1, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/69610577494316"},
+    {"id": "gid://shopify/ProductVariant/67630296793388", "baslik": "150 Gr", "fiyat": "250.00", "stok": 0, "takip": false, "inventoryItem": "gid://shopify/InventoryItem/69610577527084"}]},
+  {"urun": "Tahin Cam Kavanoz", "id": "gid://shopify/Product/10251326193964",
+   "varyantlar": [{"id": "gid://shopify/ProductVariant/53123965747500", "baslik": "Kavanoz", "fiyat": "275.00", "karsilastirma_fiyati": "450.00", "stok": 12, "takip": true, "inventoryItem": "gid://shopify/InventoryItem/55184743072044"}]}
+ ]
+}

@@ -1,0 +1,703 @@
+{
+ "not": "2026-11-27 meta alan değişikliği öncesi yedek",
+ "diyet_tercihleri": {
+  "gid://shopify/Product/9321741713708": {
+   "handle": "dolmalik-biber-aci",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321741746476": {
+   "handle": "dolmalik-biber-tatli-kirmizi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321741812012": {
+   "handle": "dolmalik-biber-tatli-topak",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321741877548": {
+   "handle": "dolmalik-kabak-kosesefer-sakiz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321742074156": {
+   "handle": "dolmalik-acur",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742106924": {
+   "handle": "antep-fistik-ozel",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939416876\"]"
+  },
+  "gid://shopify/Product/9321742401836": {
+   "handle": "incir-ozel-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321742565676": {
+   "handle": "sirke-elma-500-cc",
+   "value": "[\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742598444": {
+   "handle": "sirke-alic-500-cc",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9321742663980": {
+   "handle": "sirke-uzum-500-cc",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742729516": {
+   "handle": "bugday-hediklik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742795052": {
+   "handle": "bulgur-cig",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742860588": {
+   "handle": "bulgur-koftelik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742926124": {
+   "handle": "bulgur-koftelik-esmer-siyah",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321742991660": {
+   "handle": "bulgur-pilavlik-kepekli-tam-bugday",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743057196": {
+   "handle": "bulgur-pilavlik-altin-iri",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743122732": {
+   "handle": "bulgur-pilavlik-altin-orta",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743253804": {
+   "handle": "firik-bulguru",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743319340": {
+   "handle": "irmik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743384876": {
+   "handle": "kuru-fasulye-seker",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743417644": {
+   "handle": "kuru-fasulye-dermeson",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743483180": {
+   "handle": "lolaz-borulce",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321743581484": {
+   "handle": "mas-fasulyesi-yerli",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743647020": {
+   "handle": "mercimek-corbalik-kirmizi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743712556": {
+   "handle": "mercimek-pilavlik-antep",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743778092": {
+   "handle": "mercimek-yesil",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321743810860": {
+   "handle": "nohut-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743909164": {
+   "handle": "nohut-yerli",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321743974700": {
+   "handle": "pirinc-baldo-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744040236": {
+   "handle": "pirinc-sariceltik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744105772": {
+   "handle": "pirinc-unu-yuvarlamalik",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9321744138540": {
+   "handle": "sehriye-kavrulmus-tel",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744236844": {
+   "handle": "ada-cayi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321744367916": {
+   "handle": "deve-gozu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9321744466220": {
+   "handle": "dut-pekmezi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9321744498988": {
+   "handle": "keciboynuzu-pekmezi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744597292": {
+   "handle": "nar-eksisi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744695596": {
+   "handle": "uzum-pekmezi-kati",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321744826668": {
+   "handle": "antep-tursusu-acur",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321745187116": {
+   "handle": "antep-peynir-salamura-tuzlu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939154732\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321745645868": {
+   "handle": "zeytinyagli-sarma",
+   "value": "[\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\"]"
+  },
+  "gid://shopify/Product/9321745711404": {
+   "handle": "zeytinyagli-dolma",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9321745842476": {
+   "handle": "occe-mucver-kizartma",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939154732\"]"
+  },
+  "gid://shopify/Product/9321745875244": {
+   "handle": "biber-salca-psikopat-aci",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327270101292": {
+   "handle": "bademici-cig-yerli-xl-1",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327270330668": {
+   "handle": "biber-salca-aci",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327270527276": {
+   "handle": "domates-salcasi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327270658348": {
+   "handle": "ucu-bir-arada-salca-aci-biber-tatli-biber-domates",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327270723884": {
+   "handle": "atom-sus-biber",
+   "value": "[\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327271051564": {
+   "handle": "dolmalik-kabak-haylan",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327271379244": {
+   "handle": "dolmalik-patlican",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327271543084": {
+   "handle": "bamya-kurusu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327271641388": {
+   "handle": "domates-kurusu",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\"]"
+  },
+  "gid://shopify/Product/9327271870764": {
+   "handle": "patlican-kurusu-dogranmis-bork",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327272132908": {
+   "handle": "pul-biber-aci-ev-tipi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327272231212": {
+   "handle": "ipek-pul-biber-aci",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327272329516": {
+   "handle": "psikopat-pul-biber-cok-aci",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327272395052": {
+   "handle": "pul-biber-tatli-ev-tipi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327272493356": {
+   "handle": "toz-biber-aci",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327272591660": {
+   "handle": "isot-biber-orta-aci",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327272689964": {
+   "handle": "toz-biber-tatli",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327272821036": {
+   "handle": "antep-fistik-agacalti-ben",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939220268\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939154732\"]"
+  },
+  "gid://shopify/Product/9327272886572": {
+   "handle": "antep-fistik-siirt-asi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327273017644": {
+   "handle": "antep-fistik-klasik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327273214252": {
+   "handle": "antep-fistik-super-secme",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327273279788": {
+   "handle": "antep-fistik-ici-gulic",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327273443628": {
+   "handle": "antep-fistik-ici-kusgozu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327273804076": {
+   "handle": "antep-fistik-ici-kirmizi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327274000684": {
+   "handle": "ay-cekirdek-siyah-dakota-xl",
+   "value": "[\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\"]"
+  },
+  "gid://shopify/Product/9327274230060": {
+   "handle": "bademici-kavrulmus-yerli-xl",
+   "value": "[\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\"]"
+  },
+  "gid://shopify/Product/9327274295596": {
+   "handle": "bugday-cerezi-gavurga",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327274459436": {
+   "handle": "cevizici",
+   "value": "[\"gid://shopify/Metaobject/141652754732\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327274557740": {
+   "handle": "findikici-giresun-cig",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327274590508": {
+   "handle": "findikici-giresun-kavrulmus",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327274754348": {
+   "handle": "findikici-kavrulmus-pikola",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327274950956": {
+   "handle": "kaju-cig",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275311404": {
+   "handle": "karisik-antep-cerezi",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275409708": {
+   "handle": "karpuz-cekirdek-kavrulmus-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275475244": {
+   "handle": "kendir-tohumu-kavrulmus",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327275540780": {
+   "handle": "leblebi-citir",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275671852": {
+   "handle": "leblebi-sari-tuzlu",
+   "value": "[\"gid://shopify/Metaobject/141652754732\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275770156": {
+   "handle": "leblebi-tuzsuz-dagli",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275868460": {
+   "handle": "kaju-firinda-kavrulmus-kabuklu-xl-1",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327275966764": {
+   "handle": "ceviz-kabuklu-maras-ozel",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/141652754732\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327276130604": {
+   "handle": "yer-fistigi-kavrulmus-tuzsuz-xl",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327276327212": {
+   "handle": "dut-beyaz-cekirdeksiz-ozel",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327276425516": {
+   "handle": "erik-kurusu-siyah-cekirdeksiz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327276556588": {
+   "handle": "erik-kurusu-siyah-cekirdekli",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327276884268": {
+   "handle": "hurma-acve-ozel-xl-1",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327276917036": {
+   "handle": "hurma-medine-mebrum-ozel",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327277048108": {
+   "handle": "incir-duble",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327277375788": {
+   "handle": "kayisi-gunkurusu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327277539628": {
+   "handle": "kayisi-gunkurusu-ozel-xl",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327277572396": {
+   "handle": "kayisi-kabuk-zerdali",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327277736236": {
+   "handle": "kayisi-sari-klasik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\"]"
+  },
+  "gid://shopify/Product/9327277834540": {
+   "handle": "kayisi-sari-ozel",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939318572\"]"
+  },
+  "gid://shopify/Product/9327278096684": {
+   "handle": "uzum-besni-sari",
+   "value": "[\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327278129452": {
+   "handle": "uzum-cekirdeksiz-ozbek",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327278227756": {
+   "handle": "uzum-cekirdeksiz-pilavlik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327278326060": {
+   "handle": "uzum-kilis-karasi-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327278424364": {
+   "handle": "uzum-sari-cekirdeksiz-izmir",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327278522668": {
+   "handle": "bamya-tohumu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327278620972": {
+   "handle": "biberiye",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327278850348": {
+   "handle": "corekotu",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327278915884": {
+   "handle": "sirke-form-500-cc",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327279210796": {
+   "handle": "sirke-vitamin-500-cc",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327279309100": {
+   "handle": "bugday-asurelik-dogme",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327280849196": {
+   "handle": "kiraz-sapi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327281013036": {
+   "handle": "papatya",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327281144108": {
+   "handle": "rezene",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327281242412": {
+   "handle": "yesil-cay-seylan",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327281406252": {
+   "handle": "seylan-cayi-klasik-kacak",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327281570092": {
+   "handle": "seylan-cayi-mevlana",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327281602860": {
+   "handle": "misir-puskulu",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327281701164": {
+   "handle": "seylan-cayi-barut",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327281832236": {
+   "handle": "sinameki",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327281963308": {
+   "handle": "zahter-cayi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327282192684": {
+   "handle": "andiz-pekmezi-630-gr",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939220268\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327282520364": {
+   "handle": "siyah-zeytin-tas-baski-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\"]"
+  },
+  "gid://shopify/Product/9327282585900": {
+   "handle": "antep-tursusu-karisik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327282684204": {
+   "handle": "antep-tursusu-topak-biber",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939384108\"]"
+  },
+  "gid://shopify/Product/9327282749740": {
+   "handle": "corbalik-antep-tarhana",
+   "value": "[\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327282815276": {
+   "handle": "beyaz-peynir-klasik-sirdan-mayali",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327282946348": {
+   "handle": "siyah-zeytin-koy-selesi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327283011884": {
+   "handle": "sadeyag",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327283405100": {
+   "handle": "antep-peyniri-taze-tuzsuz-inek",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939154732\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327283503404": {
+   "handle": "biber-salca-tatli",
+   "value": "[\"gid://shopify/Metaobject/143444017452\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327283601708": {
+   "handle": "defne-yapragi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327283667244": {
+   "handle": "ozel-et-kofte-baharati",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327283994924": {
+   "handle": "hashas-mavi",
+   "value": "[\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/115249447212\"]"
+  },
+  "gid://shopify/Product/9327284388140": {
+   "handle": "karabiber-toz",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327284453676": {
+   "handle": "karanfil",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327284683052": {
+   "handle": "keciboynuzu-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327284814124": {
+   "handle": "kekik",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327285010732": {
+   "handle": "kekik-top-bilye",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327285141804": {
+   "handle": "kendir-tohumu-cig",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327285338412": {
+   "handle": "keten-tohumu",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/9327285469484": {
+   "handle": "kimyon-tane",
+   "value": "[\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327285600556": {
+   "handle": "kimyon-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327285862700": {
+   "handle": "kori",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327286059308": {
+   "handle": "kuru-nane",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327286157612": {
+   "handle": "limonlu-melisa-1",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327286386988": {
+   "handle": "limon-tuzu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327286616364": {
+   "handle": "mahlep",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327286812972": {
+   "handle": "mate-cayi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327287206188": {
+   "handle": "susam-kabuklu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327287370028": {
+   "handle": "sumak-tane",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327287533868": {
+   "handle": "sumak-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327287632172": {
+   "handle": "susam",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\"]"
+  },
+  "gid://shopify/Product/9327287828780": {
+   "handle": "tarcin-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327287992620": {
+   "handle": "ozel-tavuk-baharati",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327288418604": {
+   "handle": "yenibahar-tane",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327288549676": {
+   "handle": "yenibahar-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327288713516": {
+   "handle": "zencefil-tane",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327288877356": {
+   "handle": "zencefil-toz",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327288975660": {
+   "handle": "zerdecal-tane",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939351340\"]"
+  },
+  "gid://shopify/Product/9327290614060": {
+   "handle": "peynirli-borek-sebzeli",
+   "value": "[\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327290974508": {
+   "handle": "karabiber-tane",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9327291236652": {
+   "handle": "keciboynuzu-tane",
+   "value": "[\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\"]"
+  },
+  "gid://shopify/Product/9637604491564": {
+   "handle": "uzum-sucuk-cevizli",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9737225044268": {
+   "handle": "sumak-eksisi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9760711770412": {
+   "handle": "ozel-kahvaltilik-zahter",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9803418763564": {
+   "handle": "sucuk-baharati",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9808706175276": {
+   "handle": "kaju-firinda-kavrulmus-kabuksuz-xl",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9970165219628": {
+   "handle": "pilavlik-yer-fistigi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939384108\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/9975497949484": {
+   "handle": "antep-fistik-ici-toz",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939351340\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\",\"gid://shopify/Metaobject/106939220268\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939154732\"]"
+  },
+  "gid://shopify/Product/10210145698092": {
+   "handle": "cennet-hurmasi",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939416876\",\"gid://shopify/Metaobject/106939318572\",\"gid://shopify/Metaobject/106939187500\",\"gid://shopify/Metaobject/106939253036\",\"gid://shopify/Metaobject/106939285804\"]"
+  },
+  "gid://shopify/Product/10245123899692": {
+   "handle": "keci-antep-peyniri-taze-cok-az-tuzlu-vakumlu",
+   "value": "[\"gid://shopify/Metaobject/115249447212\",\"gid://shopify/Metaobject/106939154732\",\"gid://shopify/Metaobject/106939187500\"]"
+  },
+  "gid://shopify/Product/15442408767788": {
+   "handle": "cevizici-ozel-maras",
+   "value": "[\"gid://shopify/Metaobject/141652754732\", \"gid://shopify/Metaobject/115249447212\", \"gid://shopify/Metaobject/106939285804\", \"gid://shopify/Metaobject/106939253036\", \"gid://shopify/Metaobject/106939187500\"]"
+  }
+ },
+ "duzeltme_eski": {
+  "dolmalik-biber-tatli-kirmizi": {
+   "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık Biber Tatlı Kırmızı (Kapya Biber) Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık kapya biber üretimi, \"},{\"type\":\"text\",\"value\":\"Antep’in verimli topraklarında yetişen olgun kapya biberlerin\",\"bold\":true},{\"type\":\"text\",\"value\":\" hasat edilmesiyle başlar. Peki, \"},{\"type\":\"text\",\"value\":\"dolmalık biber tatlı kırmızı (kapya biber) nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" En canlı kırmızı rengini alan biberler özenle toplanır ve işleme sürecine alınır.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Geleneksel Kurutma Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretim sürecinde biberler şu aşamalardan geçer:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Biberlerin \"},{\"type\":\"text\",\"value\":\"seçilmesi ve yıkanması\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• İçlerinin \"},{\"type\":\"text\",\"value\":\"usta eller tarafından temizlenmesi\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Kurutma için \"},{\"type\":\"text\",\"value\":\"iplere dizilmesi\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Doğal güneş ışığında ve kuru havada kurutulması\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu yöntem sayesinde biberlerin \"},{\"type\":\"text\",\"value\":\"doğal rengi, aroması ve besin değeri korunur.\",\"bold\":true},{\"type\":\"text\",\"value\":\" Üretimde \"},{\"type\":\"text\",\"value\":\"hiçbir renklendirici veya koruyucu kullanılmaz.\",\"bold\":true}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kurutma işlemi tamamlandıktan sonra ürünler:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Toz ve yabancı maddelerden arındırılır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Laboratuvar analizleri ve kalite kontrol testlerinden\",\"bold\":true},{\"type\":\"text\",\"value\":\" geçirilir\\n\\n• Tazeliğini koruyacak şekilde \"},{\"type\":\"text\",\"value\":\"özenle paketlenir\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık kapya biberler, \"},{\"type\":\"text\",\"value\":\"doğal aroması ve ideal dokusu korunarak\",\"bold\":true},{\"type\":\"text\",\"value\":\" mutfaklarınıza güvenle ulaştırılır.\"}]}]}",
+   "usage": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık Biber Tatlı Kırmızı (Kapya Biber) Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık kapya biber üretimi, \"},{\"type\":\"text\",\"value\":\"Antep’in verimli topraklarında yetişen olgun kapya biberlerin\",\"bold\":true},{\"type\":\"text\",\"value\":\" hasat edilmesiyle başlar. Peki, \"},{\"type\":\"text\",\"value\":\"dolmalık biber tatlı kırmızı (kapya biber) nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" En canlı kırmızı rengini alan biberler özenle toplanır ve işleme sürecine alınır.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Geleneksel Kurutma Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretim sürecinde biberler şu aşamalardan geçer:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Biberlerin \"},{\"type\":\"text\",\"value\":\"seçilmesi ve yıkanması\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• İçlerinin \"},{\"type\":\"text\",\"value\":\"usta eller tarafından temizlenmesi\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Kurutma için \"},{\"type\":\"text\",\"value\":\"iplere dizilmesi\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Doğal güneş ışığında ve kuru havada kurutulması\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu yöntem sayesinde biberlerin \"},{\"type\":\"text\",\"value\":\"doğal rengi, aroması ve besin değeri korunur.\",\"bold\":true},{\"type\":\"text\",\"value\":\" Üretimde \"},{\"type\":\"text\",\"value\":\"hiçbir renklendirici veya koruyucu kullanılmaz.\",\"bold\":true}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kurutma işlemi tamamlandıktan sonra ürünler:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Toz ve yabancı maddelerden arındırılır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Laboratuvar analizleri ve kalite kontrol testlerinden\",\"bold\":true},{\"type\":\"text\",\"value\":\" geçirilir\\n\\n• Tazeliğini koruyacak şekilde \"},{\"type\":\"text\",\"value\":\"özenle paketlenir\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dolmalık kapya biberler, \"},{\"type\":\"text\",\"value\":\"doğal aroması ve ideal dokusu korunarak\",\"bold\":true},{\"type\":\"text\",\"value\":\" mutfaklarınıza güvenle ulaştırılır.\"}]}]}"
+  },
+  "sirke-elma-500-cc": {
+   "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Elma Sirkesi Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Elma sirkesi, \"},{\"type\":\"text\",\"value\":\"tam olgunlaşmış aromatik elmaların doğal fermantasyonu\",\"bold\":true},{\"type\":\"text\",\"value\":\" ile elde edilen geleneksel bir üründür. Peki, \"},{\"type\":\"text\",\"value\":\"elma sirkesi nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Üretim süreci, elmaların hazırlanmasından uzun fermantasyon aşamasına kadar dikkatle yürütülür.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Hammadde Hazırlığı\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretimin ilk aşamasında elmalar hazırlanır:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Mevsiminde hasat edilen \"},{\"type\":\"text\",\"value\":\"sulu ve aromatik elmalar seçilir\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Elmalar \"},{\"type\":\"text\",\"value\":\"yıkanarak temizlenir\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ardından \"},{\"type\":\"text\",\"value\":\"parçalanarak öz suyu çıkarılır\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu aşama sirkenin \"},{\"type\":\"text\",\"value\":\"doğal elma aromasını ve besin değerini\",\"bold\":true},{\"type\":\"text\",\"value\":\" korumasını sağlar.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Doğal Fermantasyon Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hazırlanan elma özleri:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Önce \"},{\"type\":\"text\",\"value\":\"doğal fermantasyonla alkole dönüşür\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ardından \"},{\"type\":\"text\",\"value\":\"asit fermantasyonu ile sirke formunu alır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Bu süreç \"},{\"type\":\"text\",\"value\":\"aylar süren doğal dönüşümle\",\"bold\":true},{\"type\":\"text\",\"value\":\" tamamlanır\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu yöntem sirkenin \"},{\"type\":\"text\",\"value\":\"doğal asidite ve karakteristik aromasını\",\"bold\":true},{\"type\":\"text\",\"value\":\" oluşturur.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Doğal İçerik\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretimde:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Sentetik asit kullanılmaz\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Renklendirici içermez\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ürün \"},{\"type\":\"text\",\"value\":\"tamamen katkısız hazırlanır\",\"bold\":true}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Fermantasyon tamamlandıktan sonra sirke kalite süreçlerinden geçirilir:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Laboratuvar analizleri uygulanır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Hijyen ve kalite kontrolleri yapılır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Tazeliğini koruyacak şekilde \"},{\"type\":\"text\",\"value\":\"özenle ambalajlanır\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu süreç sayesinde elma sirkesi, \"},{\"type\":\"text\",\"value\":\"elmanın doğal aroması ve besin değerleri korunarak\",\"bold\":true},{\"type\":\"text\",\"value\":\" mutfaklarınıza ulaştırılır.\"}]}]}",
+   "usage": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Elma Sirkesi Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Elma sirkesi, \"},{\"type\":\"text\",\"value\":\"tam olgunlaşmış aromatik elmaların doğal fermantasyonu\",\"bold\":true},{\"type\":\"text\",\"value\":\" ile elde edilen geleneksel bir üründür. Peki, \"},{\"type\":\"text\",\"value\":\"elma sirkesi nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Üretim süreci, elmaların hazırlanmasından uzun fermantasyon aşamasına kadar dikkatle yürütülür.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Hammadde Hazırlığı\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretimin ilk aşamasında elmalar hazırlanır:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Mevsiminde hasat edilen \"},{\"type\":\"text\",\"value\":\"sulu ve aromatik elmalar seçilir\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Elmalar \"},{\"type\":\"text\",\"value\":\"yıkanarak temizlenir\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ardından \"},{\"type\":\"text\",\"value\":\"parçalanarak öz suyu çıkarılır\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu aşama sirkenin \"},{\"type\":\"text\",\"value\":\"doğal elma aromasını ve besin değerini\",\"bold\":true},{\"type\":\"text\",\"value\":\" korumasını sağlar.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Doğal Fermantasyon Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hazırlanan elma özleri:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Önce \"},{\"type\":\"text\",\"value\":\"doğal fermantasyonla alkole dönüşür\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ardından \"},{\"type\":\"text\",\"value\":\"asit fermantasyonu ile sirke formunu alır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Bu süreç \"},{\"type\":\"text\",\"value\":\"aylar süren doğal dönüşümle\",\"bold\":true},{\"type\":\"text\",\"value\":\" tamamlanır\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu yöntem sirkenin \"},{\"type\":\"text\",\"value\":\"doğal asidite ve karakteristik aromasını\",\"bold\":true},{\"type\":\"text\",\"value\":\" oluşturur.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Doğal İçerik\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Üretimde:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Sentetik asit kullanılmaz\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Renklendirici içermez\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Ürün \"},{\"type\":\"text\",\"value\":\"tamamen katkısız hazırlanır\",\"bold\":true}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Fermantasyon tamamlandıktan sonra sirke kalite süreçlerinden geçirilir:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Laboratuvar analizleri uygulanır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• \"},{\"type\":\"text\",\"value\":\"Hijyen ve kalite kontrolleri yapılır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Tazeliğini koruyacak şekilde \"},{\"type\":\"text\",\"value\":\"özenle ambalajlanır\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu süreç sayesinde elma sirkesi, \"},{\"type\":\"text\",\"value\":\"elmanın doğal aroması ve besin değerleri korunarak\",\"bold\":true},{\"type\":\"text\",\"value\":\" mutfaklarınıza ulaştırılır.\"}]}]}"
+  },
+  "leblebi-tuzsuz-dagli": {
+   "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Leblebi Tuzsuz Dağlı XL Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebi tuzsuz dağlı XL üretimi, Anadolu’nun iri ve kaliteli nohutlarının tam olgunluk döneminde hasat edilmesiyle başlar. Peki, \"},{\"type\":\"text\",\"value\":\"leblebi tuzsuz dağlı XL nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Hasat edilen nohutlar önce temizlenir ve ardından haftalar süren geleneksel \"},{\"type\":\"text\",\"value\":\"tavlama ve dinlendirme\",\"bold\":true},{\"type\":\"text\",\"value\":\" aşamalarından geçirilir. Bu süreç, nohutların karakteristik aromasını kazanmasını sağlar.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Dağlama ve Kavurma Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hazırlanan nohutlar üretim tesislerinde şu işlemlerden geçer:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Tavlama ve dinlendirme\\n\\n• Kabuklarından ayrıştırma\\n\\n• \"},{\"type\":\"text\",\"value\":\"Dağlama (özel kavurma yöntemi)\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• XL boyutlarına göre sınıflandırma\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu aşamada ürünler \"},{\"type\":\"text\",\"value\":\"tuz eklenmeden ve katkı maddesi kullanılmadan\",\"bold\":true},{\"type\":\"text\",\"value\":\" hazırlanır.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Paketleme öncesinde ürünler:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Laboratuvar analizlerinden geçirilir\\n\\n• Saflık ve kalite testleri uygulanır\\n\\n• Nem ve tazelik kontrolleri yapılır\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebi tuzsuz dağlı XL, \"},{\"type\":\"text\",\"value\":\"iri taneleri ve doğal lezzetini koruyacak şekilde\",\"bold\":true},{\"type\":\"text\",\"value\":\" ambalajlanarak sizlere ulaştırılır.\"}]}]}",
+   "usage": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Leblebi Tuzsuz Dağlı XL Nasıl Üretilir?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebi tuzsuz dağlı XL üretimi, Anadolu’nun iri ve kaliteli nohutlarının tam olgunluk döneminde hasat edilmesiyle başlar. Peki, \"},{\"type\":\"text\",\"value\":\"leblebi tuzsuz dağlı XL nasıl üretilir?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Hasat edilen nohutlar önce temizlenir ve ardından haftalar süren geleneksel \"},{\"type\":\"text\",\"value\":\"tavlama ve dinlendirme\",\"bold\":true},{\"type\":\"text\",\"value\":\" aşamalarından geçirilir. Bu süreç, nohutların karakteristik aromasını kazanmasını sağlar.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Dağlama ve Kavurma Süreci\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hazırlanan nohutlar üretim tesislerinde şu işlemlerden geçer:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Tavlama ve dinlendirme\\n\\n• Kabuklarından ayrıştırma\\n\\n• \"},{\"type\":\"text\",\"value\":\"Dağlama (özel kavurma yöntemi)\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• XL boyutlarına göre sınıflandırma\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu aşamada ürünler \"},{\"type\":\"text\",\"value\":\"tuz eklenmeden ve katkı maddesi kullanılmadan\",\"bold\":true},{\"type\":\"text\",\"value\":\" hazırlanır.\"}]},{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kalite Kontrol ve Paketleme\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Paketleme öncesinde ürünler:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• Laboratuvar analizlerinden geçirilir\\n\\n• Saflık ve kalite testleri uygulanır\\n\\n• Nem ve tazelik kontrolleri yapılır\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebi tuzsuz dağlı XL, \"},{\"type\":\"text\",\"value\":\"iri taneleri ve doğal lezzetini koruyacak şekilde\",\"bold\":true},{\"type\":\"text\",\"value\":\" ambalajlanarak sizlere ulaştırılır.\"}]}]}"
+  },
+  "hurma-medine-mebrum-ozel": {
+   "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Hurma Medine Mebrum Özel Nerede Kullanılır?\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"İnce kabuklu, diri dokulu ve \"},{\"type\":\"text\",\"value\":\"karakteristik kahverengi-kırmızı rengiyle\",\"bold\":true},{\"type\":\"text\",\"value\":\" bilinen Mebrum hurması, hurma çeşitleri arasında \"},{\"type\":\"text\",\"value\":\"en seçkin ve dayanıklı türlerden biridir.\",\"bold\":true},{\"type\":\"text\",\"value\":\" Peki, \"},{\"type\":\"text\",\"value\":\"hurma medine mebrum özel nerede kullanılır?\",\"bold\":true}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Geleneksel İkramlarda\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Antep mutfağının köklü misafirperverlik geleneğinde hurma:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Mırra veya Türk kahvesi yanında\",\"bold\":true},{\"type\":\"text\",\"value\":\" ikram edilir\\n\\n• Özel misafir sofralarında \"},{\"type\":\"text\",\"value\":\"saygın bir ikramlık\",\"bold\":true},{\"type\":\"text\",\"value\":\" olarak sunulur\\n\\n• \"},{\"type\":\"text\",\"value\":\"İftar sofralarında\",\"bold\":true},{\"type\":\"text\",\"value\":\" oruç açmanın klasik lezzetlerinden biridir\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Atıştırmalık ve Tariflerde\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Mebrum hurması farklı tariflerde de kullanılır:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• İçine \"},{\"type\":\"text\",\"value\":\"ceviz, badem veya Antep fıstığı doldurularak\",\"bold\":true},{\"type\":\"text\",\"value\":\" hazırlanan atıştırmalıklar\\n\\n• \"},{\"type\":\"text\",\"value\":\"Enerji topları ve sağlıklı bar tarifleri\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Rafine şeker yerine \"},{\"type\":\"text\",\"value\":\"doğal tatlandırıcı\",\"bold\":true},{\"type\":\"text\",\"value\":\" olarak tatlılarda\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Günlük Sağlıklı Tüketimde\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Yüksek lif ve doğal şeker içeriği sayesinde:\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Hızlı enerji kaynağıdır\",\"bold\":true},{\"type\":\"text\",\"value\":\"\\n\\n• Spor öncesi veya ara öğünlerde tüketilebilir\\n\\n• Doğal ve doyurucu bir \"},{\"type\":\"text\",\"value\":\"sağlıklı atıştırmalıktır\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Titizlikle seçilen \"},{\"type\":\"text\",\"value\":\"hurma medine mebrum özel\",\"bold\":true},{\"type\":\"text\",\"value\":\", formunu ve tazeliğini koruyarak hem \"},{\"type\":\"text\",\"value\":\"özel sunumlarınızda hem günlük tüketimde\",\"bold\":true},{\"type\":\"text\",\"value\":\" güvenle tercih edilebilir.\"}]}]}",
+   "usage": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Hurma Medine Mebrum Özel Nasıl Üretilir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Medine bölgesinin sıcak ve kuru ikliminde yetişen \"},{\"type\":\"text\",\"value\":\"Mebrum hurması\",\"bold\":true},{\"type\":\"text\",\"value\":\", doğal olgunlaşma sürecini tamamladıktan sonra özenle hasat edilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Yetiştirme Süreci\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hurmalık bahçelerinde yetişen meyveler, ağaç üzerinde tam olgunluğa ulaşana kadar bekletilir. Bu süreç hurmanın doğal şeker oranını ve dokusunu geliştirir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Elle Hasat\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Olgunlaşan hurma salkımları, geleneksel yöntemlerle \"},{\"type\":\"text\",\"value\":\"elle toplanır\",\"bold\":true},{\"type\":\"text\",\"value\":\" ve kaliteye göre seçilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Temizleme ve Ayıklama\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Toplanan hurmalar yabancı maddelerden arındırılır ve boyut ile kaliteye göre ayrılır.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Paketleme\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Seçilen hurmalar tazeliğini koruyacak şekilde paketlenir ve tüketime sunulur.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bu süreç sayesinde \"},{\"type\":\"text\",\"value\":\"Mebrum hurması\",\"bold\":true},{\"type\":\"text\",\"value\":\", doğal yapısını ve kendine özgü aromasını koruyarak sofralara ulaşır.\"}]}]}"
+  },
+  "cevizici-ozel-maras": {
+   "production": null,
+   "usage": null
+  }
+ }
+}

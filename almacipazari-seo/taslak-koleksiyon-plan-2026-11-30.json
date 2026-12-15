@@ -1,0 +1,663 @@
+[
+ {
+  "handle": "beyaz-karabiber",
+  "id": "gid://shopify/Product/10251323015468",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar",
+   "biber"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "yesil-karabiber",
+  "id": "gid://shopify/Product/10251326652716",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar",
+   "biber"
+  ],
+  "mevcut": [
+   "baharat"
+  ]
+ },
+ {
+  "handle": "cemen-otu",
+  "id": "gid://shopify/Product/10251323179308",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "isirgan-tohumu",
+  "id": "gid://shopify/Product/10251324129580",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "chia-tohumu",
+  "id": "gid://shopify/Product/10251323244844",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "mahlep-tane",
+  "id": "gid://shopify/Product/10251325243692",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "sarimsak-tozu",
+  "id": "gid://shopify/Product/10251325866284",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "sogan-tozu",
+  "id": "gid://shopify/Product/10251326030124",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kabuk-tarcin",
+  "id": "gid://shopify/Product/10251324358956",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "seylan-tarcini-kabuk",
+  "id": "gid://shopify/Product/10251324391724",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kakule",
+  "id": "gid://shopify/Product/10251324522796",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "mor-reyhan",
+  "id": "gid://shopify/Product/10251325604140",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "altin-otu",
+  "id": "gid://shopify/Product/10251322753324",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "hibiskus",
+  "id": "gid://shopify/Product/10251323834668",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "lavanta",
+  "id": "gid://shopify/Product/10251325047084",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "mor-reyhan-cayi",
+  "id": "gid://shopify/Product/10251325636908",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kusburnu",
+  "id": "gid://shopify/Product/10251324981548",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "file-badem",
+  "id": "gid://shopify/Product/10251323670828",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "makadamya-findigi-kabuklu",
+  "id": "gid://shopify/Product/10251325341996",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "pikan-cevizi",
+  "id": "gid://shopify/Product/10251325735212",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kirik-leblebi",
+  "id": "gid://shopify/Product/10251324719404",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kabak-cekirdegi-cig",
+  "id": "gid://shopify/Product/9321742237996",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [],
+  "mevcut": [
+   "cerez",
+   "kuruyemisler"
+  ]
+ },
+ {
+  "handle": "kabak-cekirdegi-super-secme",
+  "id": "gid://shopify/Product/9327274852652",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [],
+  "mevcut": [
+   "cerez",
+   "kuruyemisler"
+  ]
+ },
+ {
+  "handle": "findikici-kavrulmus-pikola",
+  "id": "gid://shopify/Product/9327274754348",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": [
+   "cerez"
+  ]
+ },
+ {
+  "handle": "incir-naturel",
+  "id": "gid://shopify/Product/9327277146412",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuru-meyveler",
+   "meyve-kurulari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kayisi-sari-klasik",
+  "id": "gid://shopify/Product/9327277736236",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "meyve-kurulari"
+  ],
+  "mevcut": [
+   "kuru-meyveler"
+  ]
+ },
+ {
+  "handle": "bakla",
+  "id": "gid://shopify/Product/10251322884396",
+  "tag_ekle": "Bakliyatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bakliyatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "basmati-pirinc",
+  "id": "gid://shopify/Product/10251322949932",
+  "tag_ekle": "Bakliyatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bakliyatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kinoa",
+  "id": "gid://shopify/Product/10251324653868",
+  "tag_ekle": "Bakliyatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bakliyatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "sehriyeli-bulgur",
+  "id": "gid://shopify/Product/10251325899052",
+  "tag_ekle": "Bakliyatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bakliyatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "bugday-hediklik",
+  "id": "gid://shopify/Product/9321742729516",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bakliyatlar"
+  ],
+  "mevcut": [
+   "bakliyat"
+  ]
+ },
+ {
+  "handle": "bulgur-pilavlik-kepekli-tam-bugday",
+  "id": "gid://shopify/Product/9321742991660",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [],
+  "mevcut": [
+   "bakliyat",
+   "bakliyatlar"
+  ]
+ },
+ {
+  "handle": "himalaya-tuzu-iri",
+  "id": "gid://shopify/Product/10251323900204",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "himalaya-tuzu-toz",
+  "id": "gid://shopify/Product/10251326259500",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "sut-tozu",
+  "id": "gid://shopify/Product/10251326062892",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "sarkuteri",
+   "sarkuteri-1"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "leblebi-sekeri",
+  "id": "gid://shopify/Product/10251325079852",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler",
+   "sekerleme"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kizamik-sekeri",
+  "id": "gid://shopify/Product/9327285240108",
+  "tag_ekle": null,
+  "tag_sil": "Baharatlar",
+  "koleksiyon_ekle": [
+   "sekerleme"
+  ],
+  "mevcut": [
+   "baharat"
+  ]
+ },
+ {
+  "handle": "turk-cayi-mayis-ozel-hasat-500-gr",
+  "id": "gid://shopify/Product/9327281307948",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "bitki-caylari"
+  ],
+  "mevcut": [
+   "caylar"
+  ]
+ },
+ {
+  "handle": "occe-mucver-kizartma",
+  "id": "gid://shopify/Product/9321745842476",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "yoresel-yemekler",
+   "antep-yemekleri"
+  ],
+  "mevcut": [
+   "yemekler"
+  ]
+ },
+ {
+  "handle": "dil-peyniri",
+  "id": "gid://shopify/Product/10251323506988",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "peynir-zeytin-1"
+  ],
+  "mevcut": [
+   "sarkuteri",
+   "sarkuteri-1"
+  ]
+ },
+ {
+  "handle": "antep-fistik-kiracagi-sari-dokme",
+  "id": "gid://shopify/Product/9327273050412",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [],
+  "mevcut": [
+   "cerez"
+  ]
+ },
+ {
+  "handle": "kirmizi-karabiber",
+  "id": "gid://shopify/Product/10251324784940",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar",
+   "biber"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "uzum-cekirdegi",
+  "id": "gid://shopify/Product/10251326357804",
+  "tag_ekle": "Baharatlar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "baharatlar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "makadamya-findigi",
+  "id": "gid://shopify/Product/10251325276460",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "menengic",
+  "id": "gid://shopify/Product/10251325374764",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kabak-cekirdegi-ici",
+  "id": "gid://shopify/Product/10251324227884",
+  "tag_ekle": "Kuruyemişler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruyemisler"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "cir-kayisi",
+  "id": "gid://shopify/Product/10251323343148",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuru-meyveler",
+   "meyve-kurulari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "uzum-salkim",
+  "id": "gid://shopify/Product/10254902722860",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuru-meyveler",
+   "meyve-kurulari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "sivri-biber-salcasi",
+  "id": "gid://shopify/Product/10251325964588",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "salcalar",
+   "salcalar-1",
+   "sarkuteri-1"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "yaprak-helva",
+  "id": "gid://shopify/Product/10251326554412",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "tahin-pekmez",
+   "sekerleme",
+   "sarkuteri-1"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "leblebili-yaprak-helva",
+  "id": "gid://shopify/Product/10251325145388",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "tahin-pekmez",
+   "sekerleme",
+   "sarkuteri-1"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "suzme-cicek-bali",
+  "id": "gid://shopify/Product/10251326128428",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "pekmezler",
+   "tahin-pekmez"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "corek-otu-bali",
+  "id": "gid://shopify/Product/10251323441452",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "pekmezler",
+   "tahin-pekmez"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "menengic-kahvesi-toz",
+  "id": "gid://shopify/Product/10251325440300",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "menengic-kahvesi-macun",
+  "id": "gid://shopify/Product/10251325505836",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "caylar",
+   "bitki-caylari"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "lor-boregi",
+  "id": "gid://shopify/Product/10251325210924",
+  "tag_ekle": "Yöresel Yemekler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "yoresel-yemekler",
+   "antep-yemekleri"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "fistikli-sekerli-borek",
+  "id": "gid://shopify/Product/10251323736364",
+  "tag_ekle": "Yöresel Yemekler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "yoresel-yemekler",
+   "antep-yemekleri",
+   "antep-fistiklilar"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "eksili-ufak-kofte",
+  "id": "gid://shopify/Product/10251323539756",
+  "tag_ekle": "Yöresel Yemekler",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "yoresel-yemekler",
+   "antep-yemekleri"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "havuclu-tursu",
+  "id": "gid://shopify/Product/10251323769132",
+  "tag_ekle": null,
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "sarkuteri",
+   "tursu",
+   "sarkuteri-1"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "kirmizi-cin-biber-kurusu",
+  "id": "gid://shopify/Product/10251325538604",
+  "tag_ekle": "Kuruluklar Dolmalıklar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruluklar-ve-kurutulmus-sebzeler",
+   "biber"
+  ],
+  "mevcut": []
+ },
+ {
+  "handle": "asma-yapragi",
+  "id": "gid://shopify/Product/10251326488876",
+  "tag_ekle": "Kuruluklar Dolmalıklar",
+  "tag_sil": null,
+  "koleksiyon_ekle": [
+   "kuruluklar-ve-kurutulmus-sebzeler"
+  ],
+  "mevcut": []
+ }
+]

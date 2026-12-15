@@ -1,0 +1,102 @@
+{
+ "suzme-cicek-bali": {
+  "id": "gid://shopify/Product/10251326128428",
+  "descriptionHtml": "<p>Süzme çiçek balı, petekten <strong>süzülerek kavanozlanan yerli</strong> çiçek balıdır.</p><p>Kahvaltıda ve tatlandırmada kullanılır. Çörek otu tarlalarında üretilen bal için <a href=\"/products/corek-otu-bali\">Çörek Otu Balı</a>.</p><p><strong>Paket:</strong> 1 kavanoz (1 kg).</p>",
+  "seo": {
+   "title": "Süzme Çiçek Balı 1 kg Cam Kavanoz Fiyatı",
+   "description": "Petekten süzülerek kavanozlanan yerli çiçek balı, 1 kg. Kahvaltıda tereyağı ve kaymakla, yoğurtta, çayda ve tatlıda kullanılır. Kahvaltınız için sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Süzme Çiçek Balı Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Süzme çiçek balı, petekten süzülerek kavanozlanan yerli çiçek balıdır. Arılar nektarı farklı kır çiçeklerinden topladığı için rengi ve tadı mevsime göre küçük farklar gösterebilir. 1 kg'lık kavanozda gönderilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Süzme bal nasıl elde edilir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Arılar olgunlaşan balı peteğin gözlerinde mumla kapatır. Mum kapaklar açılır ve bal petekten süzülerek ayrılır, ardından kavanozlanır.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Çiçek balı neden donar?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Bal serin ortamda kristalleşebilir; bu olağan bir değişimdir. Kavanozu ılık su dolu bir kaba koyup suyu 40 °C'yi geçirmeden bekletirseniz yeniden akışkan olur.\"}]}]}",
+  "usage_degisti": false
+ },
+ "corek-otu-bali": {
+  "id": "gid://shopify/Product/10251323441452",
+  "descriptionHtml": "<p>Çörek otu balı, kovanları <strong>çörek otu tarlalarında</strong> bulunan arıların bu çiçeklerden yaptığı baldır. İçine tohum eklenmez; tadı çiçekten gelir.</p><p>Sade çiçek balı için <a href=\"/products/suzme-cicek-bali\">Süzme Çiçek Balı</a>.</p><p><strong>Paket:</strong> 1 kavanoz (900 g).</p>",
+  "seo": {
+   "title": "Çörek Otu Balı 900 g Cam Kavanoz Fiyatı",
+   "description": "Kovanları çörek otu tarlalarında duran arıların yaptığı bal, 900 g cam kavanozda. Tohum eklenmez; koyu rengi ve belirgin tadı çiçekten gelir. Sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Çörek Otu Balı Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Çörek otu balı, kovanları çörek otu tarlalarında bulunan arıların bu çiçeklerden yaptığı baldır. İçine çörek otu tohumu eklenmez; koyu rengi ve kendine özgü tadı çiçekten gelir. 900 g'lık kavanozda gönderilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Çörek otu balının tadı nasıldır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Çiçek balına göre daha koyu renkli ve tadı daha belirgindir. Hafif bir acımsılık hissedilebilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Bal kristalleşirse ne yapılır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kristalleşme balda olağan bir değişimdir. Kavanozu kapağı açık olarak ılık su dolu bir kaba koyun ve suyu 40 °C'yi geçirmeden bal akışkanlaşana kadar bekletin.\"}]}]}",
+  "usage_degisti": false
+ },
+ "kirmizi-cin-biber-kurusu": {
+  "id": "gid://shopify/Product/10251325538604",
+  "descriptionHtml": "<p>Kırmızı cin biber kurusu, <strong>küçük ve acı</strong> kırmızı biberlerin kurutulmuş hâlidir.</p><p>Yemeklere, soslara ve turşulara acılık için eklenir. Diğer kurutulmuş sebzeler için <a href=\"/collections/kuruluklar-ve-kurutulmus-sebzeler\">Kuruluklar</a>.</p><p><strong>Paket:</strong> 1 ip.</p>",
+  "seo": {
+   "title": "Kırmızı Cin Biber Kurusu Fiyatı, Bütün",
+   "description": "Küçük ve acı kırmızı cin biberinin kurusu, bütün olarak. Tencere yemeğine, kızdırma yağına ve turşuya acılık verir. İpe dizili 1 ip olarak gelir. Sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı Cin Biber Kurusu Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı cin biber kurusu, küçük ve acı kırmızı biberlerin kurutulmuş hâlidir. Biberler dalında kızarınca toplanır ve kurutulur. İpe dizili ve bütün olarak gönderilir; az miktarı yemeğe belirgin bir acılık verir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Cin biberin acılığı nasıl ayarlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Acılığın çoğu, çekirdeklerin tutunduğu beyaz iç zardadır. Daha hafif bir acılık için biberi ikiye bölüp bu zarı ve çekirdekleri çıkarın; daha acı istiyorsanız bütün olarak ya da ezerek kullanın.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kuru cin biberle çalışırken nelere dikkat edilir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Biberi kırdıktan sonra ellerinizi yıkayın ve gözünüze dokunmayın. Kızgın yağa attığınızda çıkan buharı solumamaya dikkat edin.\"}]}]}",
+  "usage_degisti": false
+ },
+ "kinoa": {
+  "id": "gid://shopify/Product/10251324653868",
+  "descriptionHtml": "<p>Kinoa, tahıl gibi pişirilen <strong>küçük tohumlardır</strong>. Salata ve pilavda kullanılır.</p><p>Pişirmeden önce soğuk suda iyice yıkanması önerilir.</p><p><strong>Paket:</strong> 1 kg, 500 g ve 250 g. Diğer ürünler için <a href=\"/collections/bakliyatlar\">Bakliyat</a>.</p>",
+  "seo": {
+   "title": "Kinoa Fiyatı, Pilavlık ve Salatalık Kinoa",
+   "description": "Tahıl gibi pişirilen kinoa. Soğuk suda yıkanıp 1 ölçüye 2 ölçü suyla yaklaşık 15 dakikada pişer; salata ve pilav için. 250 g, 500 g, 1 kg paket. Sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kinoa Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kinoa, tahıl gibi pişirilen küçük tohumlardır. Tohumların yüzeyinde saponin denen acımsı bir tabaka bulunur; pişirmeden önce soğuk suda iyice yıkanması bu yüzden önerilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kinoa nasıl yıkanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"İnce gözlü bir süzgece koyun ve soğuk akan suyun altında, köpük kalmayana kadar elinizle karıştırarak yıkayın.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kinoa nasıl pişirilir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"1 ölçü kinoaya 2 ölçü su koyun. Kaynayınca kısık ateşte kapağı kapalı yaklaşık 15 dakika pişirin, ocaktan alıp 5 dakika demlendirin ve çatalla kabartın.\"}]}]}",
+  "usage_degisti": false
+ },
+ "bakla": {
+  "id": "gid://shopify/Product/10251322884396",
+  "descriptionHtml": "<p>Kuru bakla, olgunlaşıp <strong>kurutulmuş bakla tanesidir</strong>. Fava ve zeytinyağlı yemeklerde kullanılır.</p><p>Pişirmeden önce bir gece suda bekletilmesi önerilir.</p><p><strong>Paket:</strong> 1 kg, 500 g ve 250 g. Diğer ürünler için <a href=\"/collections/bakliyatlar\">Bakliyat</a>.</p>",
+  "seo": {
+   "title": "Kuru Bakla Fiyatı, Favalık Bakla Paketleri",
+   "description": "Kurutulmuş bakla tanesi. Bir gece suda bekletilip haşlanır; fava ve zeytinyağlı yemeklerde kullanılır. 250 g, 500 g ve 1 kg paket. Fava için sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kuru Bakla Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kuru bakla, olgunlaşıp kurutulmuş bakla tanesidir. Taze bakla kabuğuyla sebze olarak pişirilir; kuru bakla ise tarlada kuruyan tanelerden elde edilir ve fava ile zeytinyağlıların malzemesidir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kuru bakla kaç saat ıslatılır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Pişirmeden önce bir gece suda bekletin. Islatma suyunu dökün, taze suyla haşlayın.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kuru baklanın kabuğu soyulur mu?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Fava için soyulur. Islatılan baklanın kabuğu yumuşar ve parmakla bastırınca kolayca çıkar.\"}]}]}",
+  "usage_degisti": false
+ },
+ "leblebi-sekeri": {
+  "id": "gid://shopify/Product/10251325079852",
+  "descriptionHtml": "<p>Leblebi şekeri, <strong>şekerle kaplanmış</strong> leblebidir. Bayram ve misafir ikramlarında sunulur.</p><p>Bademli hâli için <a href=\"/products/badem-sekeri\">Badem Şekeri</a>.</p><p><strong>Paket:</strong> 1 kg, 500 g ve 250 g. Diğer ürünler için <a href=\"/collections/sekerleme\">Şekerleme</a>.</p>",
+  "seo": {
+   "title": "Leblebi Şekeri Fiyatı, 250 g, 500 g, 1 kg",
+   "description": "Şeker şurubuyla kat kat kaplanmış çıtır leblebi. Bayram, düğün ve misafir ikramlarında şekerlikte sunulur. 1 kg, 500 g, 250 g paket. Bayram için sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Leblebi Şekeri Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebi şekeri, şekerle kaplanmış leblebidir. Dışı sert şeker kabuğu, içi çıtır leblebidir. Bayram ve misafir ikramlarında sunulur.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Leblebi şekeri nasıl yapılır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Leblebiler dönen kazanlara konur, üzerlerine şeker şurubu azar azar dökülür. Leblebiler döndükçe şurup eşit yayılıp kurur. İşlem kat kat tekrarlanarak sert kabuk oluşur.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Leblebi şekeri nasıl saklanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Nem şeker kabuğunu yumuşatır. Ağzı kapalı bir kapta, serin ve kuru bir yerde saklayın.\"}]}]}",
+  "usage_degisti": false
+ },
+ "luks-karisik-cerez": {
+  "id": "gid://shopify/Product/10251324555564",
+  "descriptionHtml": "<p>Lüks karışık çerezde <strong>kaju, badem, fındık ve Antep fıstığı</strong> bir arada bulunur.</p><p>Menengiç, kendir ve leblebili karışım için <a href=\"/products/karisik-antep-cerezi\">Karışık Antep Çerezi</a>. Diğer kuruyemişler için <a href=\"/collections/kuruyemisler\">Kuruyemişler</a>.</p><p><strong>Paket:</strong> 1 kg, 500 g ve 250 g.</p>",
+  "seo": {
+   "title": "Lüks Karışık Çerez: Kaju, Badem, Fındık",
+   "description": "Kaju, badem, fındık ve Antep fıstığından oluşan lüks karışık çerez; leblebi ya da ay çekirdeği gibi dolgu yok. 1 kg, 500 g, 250 g paket. Sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Lüks Karışık Çerez Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Lüks karışık çerezde kaju, badem, fındık ve Antep fıstığı bir arada bulunur. Leblebi ya da ay çekirdeği gibi dolgu çerezi yoktur. Paket 1 kg, 500 g ve 250 g'dır.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Karışımın oranı her pakette aynı mı?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dört kuruyemiş her pakette bulunur. Kuruyemişler ayrı ayrı hazırlanıp karıştırıldığı için oranlar partiden partiye küçük farklar gösterebilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Lüks karışık çerez nasıl saklanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Paketi açtıktan sonra ağzı kapalı bir kavanoza alın ve serin bir yerde saklayın.\"}]}]}",
+  "usage_degisti": false
+ },
+ "mahlep-tane": {
+  "id": "gid://shopify/Product/10251325243692",
+  "descriptionHtml": "<p>Mahlep tane, idris ağacı meyvesinin <strong>çekirdek içidir</strong>. Çörek ve hamur işlerine kendine özgü kokusunu verir.</p><p>Tane hâlinde gönderilir; kullanmadan önce öğütülür. Öğütülmüş hâli için <a href=\"/products/mahlep\">Mahlep</a>.</p><p><strong>Paket:</strong> 1 kg, 500 g, 250 g ve 100 g. Diğer ürünler için <a href=\"/collections/baharatlar\">Baharatlar</a>.</p>",
+  "seo": {
+   "title": "Mahlep Tane Fiyatı, Çörek Baharatı 100 g",
+   "description": "İdris ağacı çekirdeğinin içi, tane mahlep. Öğütülerek çörek, açma, poğaça ve kurabiye hamuruna eklenir. 100 g ile 1 kg arası. Bayram çöreği için sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Mahlep Tane Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Mahlep, idris ağacının (Prunus mahaleb) küçük meyvelerinin çekirdek içidir. Meyvenin eti yenmez; çekirdekler kırılarak içindeki açık kahverengi taneler çıkarılır. Bu ürün tane hâlindedir, kullanmadan önce öğütülür.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Mahlep nasıl öğütülür?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kahve değirmeninde ya da havanda, kullanacağınız kadar öğütün. Öğütülmüş mahlep kokusunu kısa sürede kaybeder.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Mahlep hamura ne zaman eklenir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Öğütülmüş mahlep un ve diğer kuru malzemelerle birlikte eklenir, böylece hamura eşit dağılır.\"}]}]}",
+  "usage_degisti": false
+ },
+ "lor-boregi": {
+  "id": "gid://shopify/Product/10251325210924",
+  "descriptionHtml": "<p>Lor böreği, katları arasına <strong>lor peyniri</strong> konan bir Antep böreğidir. 20 adetlik paketlerde, acılı ya da acısız gönderilir.</p><p>Isıtılarak kahvaltıda ve çay saatinde sunulur. Diğer börekler için <a href=\"/products/peynirli-borek-sekerli\">Peynirli Börek Şekerli</a> ve <a href=\"/products/zeytinli-borek\">Zeytinli Börek</a>.</p><p><strong>Sipariş notları:</strong></p><ul>\n<li>Taze pişirip soğuduktan sonra gönderiyoruz. <strong>Dondurulmuş ürün gönderimi yapmıyoruz.</strong>\n</li>\n<li>Siparişlerin zamanında ulaşması için lütfen \"VIP KARGO\" seçeneğini tercih edin. Yurtiçi Kargo seçeneğiyle verilen siparişler <strong>kabul edilmemektedir</strong>.</li>\n<li>VIP KARGO ile ertesi gün teslim kampanyası bu ürün için <strong>geçerli değildir</strong>.</li>\n<li>Siparişlerin hazırlanma süresi 2-3 gündür. Yemek organizasyonunuz varsa net tarih için bizimle iletişime geçin. Hazırlık süreci nedeniyle çok nadir durumlarda sipariş iptal hakkımızı saklı tutuyoruz.</li>\n<li>Bilgi için: <strong>+90 532 650 80 90</strong>\n</li>\n</ul><p><strong>Paket:</strong> 20 adet, acılı ya da acısız.</p><div class=\"cayma-notu\"><p><strong>Cayma hakkı:</strong> Bu ürün çabuk bozulan bir gıda olduğu için cayma hakkı kapsamı dışındadır (Mesafeli Sözleşmeler Yönetmeliği md. 15/1-c). Hasarlı veya bozuk gelirse değişim ya da para iadesi yaparız. <a href=\"/pages/iptal-ve-iade\">İptal ve iade koşulları</a></p></div>",
+  "seo": {
+   "title": "Lor Böreği 20 Adet, Antep Usulü Lorlu Börek",
+   "description": "Yufka katları arasına lor peyniri konan Antep usulü lor böreği, 20 adet, acılı ya da acısız. Taze pişirilip soğuk gönderilir, ısıtılarak sunulur. Sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Lor Böreği Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Lor böreği, katları arasına lor peyniri konan bir Antep böreğidir. İç harçta lorun yanında mevsim yeşillikleri ile pul biber ve tuz gibi temel baharatlar bulunur. Acılı ve acısız seçeneği vardır; 20 adetlik paketlerde gönderilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Lor peyniri nedir?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Lor, peynir yapımında ayrılan peynir altı suyunun ısıtılmasıyla elde edilen yumuşak bir peynirdir. Türk Gıda Kodeksi Peynir Tebliği loru olgunlaştırılmadan tüketilen peynir altı suyu peynirleri arasında tanımlar.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Lor böreği nasıl ısıtılır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Fırında ya da tavada birkaç dakika ısıtıp sıcak servis edin.\"}]}]}",
+  "usage_degisti": false
+ },
+ "kirmizi-karabiber": {
+  "id": "gid://shopify/Product/10251324784940",
+  "descriptionHtml": "<p>Kırmızı karabiber, dalında <strong>tam olgunlaşıp kızaran</strong> karabiber tanelerinin kurutulmuş hâlidir.</p><p>Tane hâlinde gönderilir. Diğer karabiberler: <a href=\"/products/karabiber-tane\">Karabiber Tane</a>, <a href=\"/products/beyaz-karabiber\">Beyaz Karabiber</a>, <a href=\"/products/yesil-karabiber\">Yeşil Karabiber</a>.</p><p><strong>Paket:</strong> 1 kg, 500 g, 250 g ve 100 g. Diğer ürünler için <a href=\"/collections/baharatlar\">Baharatlar</a>.</p>",
+  "seo": {
+   "title": "Kırmızı Karabiber Tane Fiyatı, 1 kg Paket",
+   "description": "Dalında olgunlaşıp kızaran karabiber tanelerinin kurusu, kırmızı karabiber. Değirmende öğütülerek kullanılır. 100 g ile 1 kg arası paket. Hemen sipariş verin."
+  },
+  "production": "{\"type\":\"root\",\"children\":[{\"type\":\"heading\",\"level\":2,\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı Karabiber Nasıl Hazırlanır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı karabiber, karabiber bitkisinin dalında tam olgunlaşıp kızaran tanelerinin kurutulmuş hâlidir. Aynı bitkiden yeşilken toplanan taneler siyah karabiber, olgunlaşıp kabuğu soyulanlar beyaz karabiber olur. Kırmızı karabiber olgun tanenin kabuğuyla birlikte kurutulmasıyla elde edilir.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı karabiberin tadı nasıldır?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Siyah karabiberin acılığını taşır, olgun kabuğu sayesinde tadında hafif meyvemsi bir yan da bulunur.\"}]},{\"type\":\"heading\",\"level\":3,\"children\":[{\"type\":\"text\",\"value\":\"Kırmızı karabiber nasıl öğütülür?\",\"bold\":true}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Tane hâlinde gelir. Değirmende iri çekerseniz rengi yemeğin üzerinde görünür; ince çekerseniz soslara karışır.\"}]}]}",
+  "usage_degisti": false
+ }
+}

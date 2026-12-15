@@ -1,0 +1,888 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "Title",
+          "settings": {
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h2",
+            "font": "var(--font-primary--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "scheme-7cf0091d-72a7-450e-a0e0-76e9c72750b1",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "section_aJFNML": {
+      "type": "section",
+      "blocks": {
+        "text_JNkYyQ": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h1>Sıkça Sorulan Sorular</h1>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_title_1": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Marka ve ürünler</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_group_1": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "row_1": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Almacı Pazarı ile Almacı 1929 aynı işletme mi?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_1": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Evet. Almacı Pazarı, Almacı 1929 ve Almacı Gurme adlarının üçü de Almacılar Gıda Ltd. Şti.'ne ait aynı markayı anlatır. Marka, 1929'da Gaziantep'teki tarihi Almacı (Elmacı) Pazarı çarşısında küçük bir dükkânda başladı. Artık o dükkânda olmasak da üç nesildir sürdürdüğümüz mirası Gaziantep'te başka bir adresten aynı özenle devam ettiriyoruz. Tarihi çarşıyla karıştırılmasın: resmi online satış sitemiz almacipazari.com.tr'dir.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_1"
+              ]
+            },
+            "row_2": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Ürünleriniz katkı maddesi içeriyor mu?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_2": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Almacı Pazarı'nda satışa sunulan ürünler mümkün olduğunca katkısız ve geleneksel yöntemlerle üretilmiş ürünlerden oluşur. Ürün içerikleri ve üretim bilgileri ürün sayfalarında açık şekilde belirtilir.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_2"
+              ]
+            },
+            "row_3": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Ürünler nerede üretiliyor?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_3": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Almacı Pazarı'nda yer alan ürünlerin önemli bir kısmı Gaziantep ve çevresinde üretilmektedir. Bölgenin geleneksel lezzetlerini doğrudan üreticilerden temin ederek müşterilerimize ulaştırıyoruz.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_3"
+              ]
+            },
+            "row_4": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Ürünleriniz analiz ediliyor mu?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_4": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Evet. Ürünlerimiz kalite kontrol süreçlerinden geçer ve gerekli durumlarda laboratuvar analizi yapılır. Biber aflatoksin, fıstık, nar ekşisi pestisit ve nar ekşisi HMF analizleri gibi sonuçları <a href=\"/pages/analizlerimiz\">Analizlerimiz</a> sayfasında yayınlıyoruz.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_4"
+              ]
+            }
+          },
+          "block_order": [
+            "row_1",
+            "row_2",
+            "row_3",
+            "row_4"
+          ]
+        },
+        "group_title_2": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Sipariş ve teslimat</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_group_2": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "row_5": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Siparişim ne zaman kargoya verilir?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_5": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Siparişler genellikle 1-2 iş günü içinde hazırlanarak kargoya verilir. Yoğun dönemlerde hazırlık süresi kısa süreli olarak değişebilir.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_5"
+              ]
+            },
+            "row_6": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Teslimat süresi ne kadar?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_6": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Teslimat süresi genellikle 3-5 iş günüdür; yoğunluğa bağlı olarak nadiren değişebilir. MTN Hızlı Kurye ile gönderilen siparişler kargoya verildikten sonraki gün teslim edilir; MTN İstanbul, Ankara, İzmir, Bursa ve Kocaeli'nde hizmet verir.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_6"
+              ]
+            },
+            "row_7": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Hangi kargo firmalarıyla çalışıyorsunuz?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_7": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>MTN Hızlı Kurye ve Yurtiçi Kargo ile çalışıyoruz. Daha hızlı ve sağlıklı teslimat için MTN Hızlı Kurye önerilir; İstanbul, Ankara, İzmir, Bursa ve Kocaeli'nde hizmet verir. Bursa ve Kocaeli'nde yalnızca merkez bölgelere gönderim yapılır. İzmir'de Bayındır, Bergama, Beydağ, Dikili, Foça, Karaburun, Kınık, Kiraz, Ödemiş, Seferihisar, Selçuk, Tire, Aliağa, Özdere, Gümüldür ve Urla ile İstanbul'da Silivri MTN Hızlı Kurye kapsamı dışındadır.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_7"
+              ]
+            },
+            "row_8": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Kargo ücreti nasıl belirleniyor?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_8": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Kargo ücreti, kargo firmalarının fiyatlarına göre kâr eklenmeden müşteriye yansıtılır.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_8"
+              ]
+            },
+            "row_9": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Kapıda ödeme var mı?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_9": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Hayır, kapıda ödeme seçeneği bulunmuyor.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_9"
+              ]
+            },
+            "row_10": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_10": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Kredi kartı (3D Secure ile güvenli ödeme) ve havale/EFT ile ödeme yapabilirsiniz. Kapıda ödeme seçeneği bulunmuyor.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_10"
+              ]
+            },
+            "row_11": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Hasarlı ürün gelirse ne yapmalıyım?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_11": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Teslim almadan önce tutanak tutturun, fotoğraf çekin ve bizimle iletişime geçin. WhatsApp dahil +90 532 650 80 90 numarasından ulaşabilirsiniz.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_11"
+              ]
+            }
+          },
+          "block_order": [
+            "row_5",
+            "row_6",
+            "row_7",
+            "row_8",
+            "row_9",
+            "row_10",
+            "row_11"
+          ]
+        },
+        "group_title_3": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>İade</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_group_3": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "row_12": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Ürün iadesi yapabilir miyim?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_12": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Evet, ürünlerin çoğunda. Teslim aldığınız günden itibaren 14 gün içinde, paketi açılmamış ürünler için cayma hakkınızı kullanabilirsiniz. Talebinizi destek@almacipazari.com.tr adresine ya da +90 532 650 80 90 numarasına WhatsApp ile iletin. Ürünü 14 gün içinde geri gönderin. Ödemeniz, ürünü kargoya teslim ettiğiniz tarihten itibaren en geç 14 gün içinde iade edilir. Taze pişirilen yöresel yemekler, şerbetli tatlılar, taze peynirler ve taze Antep fıstığı çabuk bozulduğu için cayma hakkı kapsamı dışındadır. Hasarlı veya bozuk gelen her üründe değişim ya da para iadesi yaparız. Bunun için durumu teslimattan sonraki 5 iş günü içinde fotoğrafla bildirmenizi rica ederiz.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_12"
+              ]
+            }
+          },
+          "block_order": [
+            "row_12"
+          ]
+        },
+        "group_title_4": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>İletişim</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_group_4": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "row_13": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Almacı Pazarı'na nasıl ulaşırım?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "row_text_13": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>WhatsApp hattı: +90 532 650 80 90. Telefon: 0 (342) 321 12 13. E-posta: destek@almacipazari.com.tr. Çalışma saatleri: 09:00 - 19:30. Adres: Değirmiçem Mahallesi, Ali Fuat Cebesoy Bulvarı, Çınar Apt. No:58, 27060 Şehitkamil, Gaziantep.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_text_13"
+              ]
+            }
+          },
+          "block_order": [
+            "row_13"
+          ]
+        }
+      },
+      "block_order": [
+        "text_JNkYyQ",
+        "group_title_1",
+        "accordion_group_1",
+        "group_title_2",
+        "accordion_group_2",
+        "group_title_3",
+        "accordion_group_3",
+        "group_title_4",
+        "accordion_group_4"
+      ],
+      "name": "t:names.faq_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-7cf0091d-72a7-450e-a0e0-76e9c72750b1",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "faq_schema": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"@id\": \"https://www.almacipazari.com.tr/pages/sikca-sorulan-sorular#faq\",\n  \"url\": \"https://www.almacipazari.com.tr/pages/sikca-sorulan-sorular\",\n  \"inLanguage\": \"tr\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Almacı Pazarı ile Almacı 1929 aynı işletme mi?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Evet. Almacı Pazarı, Almacı 1929 ve Almacı Gurme adlarının üçü de Almacılar Gıda Ltd. Şti.'ne ait aynı markayı anlatır. Marka, 1929'da Gaziantep'teki tarihi Almacı (Elmacı) Pazarı çarşısında küçük bir dükkânda başladı. Artık o dükkânda olmasak da üç nesildir sürdürdüğümüz mirası Gaziantep'te başka bir adresten aynı özenle devam ettiriyoruz. Tarihi çarşıyla karıştırılmasın: resmi online satış sitemiz almacipazari.com.tr'dir.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Ürünleriniz katkı maddesi içeriyor mu?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Almacı Pazarı'nda satışa sunulan ürünler mümkün olduğunca katkısız ve geleneksel yöntemlerle üretilmiş ürünlerden oluşur. Ürün içerikleri ve üretim bilgileri ürün sayfalarında açık şekilde belirtilir.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Ürünler nerede üretiliyor?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Almacı Pazarı'nda yer alan ürünlerin önemli bir kısmı Gaziantep ve çevresinde üretilmektedir. Bölgenin geleneksel lezzetlerini doğrudan üreticilerden temin ederek müşterilerimize ulaştırıyoruz.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Ürünleriniz analiz ediliyor mu?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Evet. Ürünlerimiz kalite kontrol süreçlerinden geçer ve gerekli durumlarda laboratuvar analizi yapılır. Biber aflatoksin, fıstık, nar ekşisi pestisit ve nar ekşisi HMF analizleri gibi sonuçları Analizlerimiz sayfasında yayınlıyoruz.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Siparişim ne zaman kargoya verilir?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Siparişler genellikle 1-2 iş günü içinde hazırlanarak kargoya verilir. Yoğun dönemlerde hazırlık süresi kısa süreli olarak değişebilir.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Teslimat süresi ne kadar?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Teslimat süresi genellikle 3-5 iş günüdür; yoğunluğa bağlı olarak nadiren değişebilir. MTN Hızlı Kurye ile gönderilen siparişler kargoya verildikten sonraki gün teslim edilir; MTN İstanbul, Ankara, İzmir, Bursa ve Kocaeli'nde hizmet verir.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Hangi kargo firmalarıyla çalışıyorsunuz?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"MTN Hızlı Kurye ve Yurtiçi Kargo ile çalışıyoruz. Daha hızlı ve sağlıklı teslimat için MTN Hızlı Kurye önerilir; İstanbul, Ankara, İzmir, Bursa ve Kocaeli'nde hizmet verir. Bursa ve Kocaeli'nde yalnızca merkez bölgelere gönderim yapılır. İzmir'de Bayındır, Bergama, Beydağ, Dikili, Foça, Karaburun, Kınık, Kiraz, Ödemiş, Seferihisar, Selçuk, Tire, Aliağa, Özdere, Gümüldür ve Urla ile İstanbul'da Silivri MTN Hızlı Kurye kapsamı dışındadır.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Kargo ücreti nasıl belirleniyor?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Kargo ücreti, kargo firmalarının fiyatlarına göre kâr eklenmeden müşteriye yansıtılır.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Kapıda ödeme var mı?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Hayır, kapıda ödeme seçeneği bulunmuyor.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Hangi ödeme yöntemlerini kabul ediyorsunuz?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Kredi kartı (3D Secure ile güvenli ödeme) ve havale/EFT ile ödeme yapabilirsiniz. Kapıda ödeme seçeneği bulunmuyor.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Hasarlı ürün gelirse ne yapmalıyım?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Teslim almadan önce tutanak tutturun, fotoğraf çekin ve bizimle iletişime geçin. WhatsApp dahil +90 532 650 80 90 numarasından ulaşabilirsiniz.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Ürün iadesi yapabilir miyim?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Evet, ürünlerin çoğunda. Teslim aldığınız günden itibaren 14 gün içinde, paketi açılmamış ürünler için cayma hakkınızı kullanabilirsiniz. Talebinizi destek@almacipazari.com.tr adresine ya da +90 532 650 80 90 numarasına WhatsApp ile iletin. Ürünü 14 gün içinde geri gönderin. Ödemeniz, ürünü kargoya teslim ettiğiniz tarihten itibaren en geç 14 gün içinde iade edilir. Taze pişirilen yöresel yemekler, şerbetli tatlılar, taze peynirler ve taze Antep fıstığı çabuk bozulduğu için cayma hakkı kapsamı dışındadır. Hasarlı veya bozuk gelen her üründe değişim ya da para iadesi yaparız. Bunun için durumu teslimattan sonraki 5 iş günü içinde fotoğrafla bildirmenizi rica ederiz.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Almacı Pazarı'na nasıl ulaşırım?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"WhatsApp hattı: +90 532 650 80 90. Telefon: 0 (342) 321 12 13. E-posta: destek@almacipazari.com.tr. Çalışma saatleri: 09:00 - 19:30. Adres: Değirmiçem Mahallesi, Ali Fuat Cebesoy Bulvarı, Çınar Apt. No:58, 27060 Şehitkamil, Gaziantep.\"\n      }\n    }\n  ]\n}\n</script>",
+        "color_scheme": "scheme-7cf0091d-72a7-450e-a0e0-76e9c72750b1",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_aJFNML",
+    "faq_schema"
+  ]
+}

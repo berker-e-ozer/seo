@@ -1,0 +1,12 @@
+{
+  "not": "Handle düzeltmesi öncesi yedek, 2026-11-26. Kaynak: Shopify Admin GraphQL products sorgusu.",
+  "urunler": [
+    {"id": "gid://shopify/Product/10309549687084", "title": "Pul Biber Acı Ev Tipi (Cam Baharatlık 100gr)", "handle": "mangal-seti-et-baharati-tavuk-baharati-aci-pul-biber-kekik-ve-karabiber-kopya"},
+    {"id": "gid://shopify/Product/10301542826284", "title": "Mangal Seti (Et Baharatı, Tavuk Baharatı, Acı Pul Biber, Kekik ve Karabiber)", "handle": "pul-biberle-tanisma-seti-7li-set-kopya"},
+    {"id": "gid://shopify/Product/10296651120940", "title": "Pul Biberle Tanışma Seti (7li Set)", "handle": "pul-biberle-tanisma-seti-ev-tipi-aci-i̇pek-aci-psikopat-aci-kopya"},
+    {"id": "gid://shopify/Product/10310102843692", "title": "Toz Biber Acı (Cam Baharatlık 100gr)", "handle": "pul-biber-i̇pek-aci-cam-baharatlik-100gr-kopya"},
+    {"id": "gid://shopify/Product/10296650137900", "title": "Acı Pul Biber Seti  (Ev Tipi Acı, İpek Acı, Psikopat Acı)", "handle": "aci-pul-biber-seti-ev-tipi-aci-i̇pek-aci-psikopat-aci"},
+    {"id": "gid://shopify/Product/10309564530988", "title": "Pul Biber İpek Acı (Cam Baharatlık 100gr)", "handle": "pul-biber-i̇pek-aci-cam-baharatlik-100gr"},
+    {"id": "gid://shopify/Product/9975497949484", "title": "Antep Fıstık İçi Toz", "handle": "antep-fistik-i̇ci-cekilmis"}
+  ]
+}

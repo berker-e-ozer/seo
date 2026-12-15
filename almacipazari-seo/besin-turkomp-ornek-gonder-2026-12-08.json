@@ -1,0 +1,55 @@
+{
+ "set": [
+  {
+   "_secenek": "corekotu",
+   "ownerId": "gid://shopify/Product/9327278850348",
+   "namespace": "custom",
+   "key": "nutritional_info",
+   "type": "rich_text_field",
+   "value": "{\"type\": \"root\", \"children\": [{\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Enerji\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 387 kcal / 1617 kJ\\n\\n\"}, {\"type\": \"text\", \"value\": \"Yağ\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 20,2 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Karbonhidrat\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 10,2 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Lif\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 37,1 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Protein\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 22,5 g\"}]}, {\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Değerler 100 g içindir ve TürKomp (Ulusal Gıda Kompozisyon Veri Tabanı) ortalamalarından alınmıştır; ürünün kendi analizi değildir. Karbonhidrata lif dahil değildir. TürKomp kaydı: Çörek otu, 12.02.0003.\", \"italic\": true}]}]}"
+  },
+  {
+   "_secenek": "bulgur-cig",
+   "ownerId": "gid://shopify/Product/9321742795052",
+   "namespace": "custom",
+   "key": "nutritional_info",
+   "type": "rich_text_field",
+   "value": "{\"type\": \"root\", \"children\": [{\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Enerji\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 357 kcal / 1495 kJ\\n\\n\"}, {\"type\": \"text\", \"value\": \"Yağ\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 4,0 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Karbonhidrat\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 65,0 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Lif\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 6,8 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Protein\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 12,1 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Tuz\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 0,01 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Potasyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 273 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Fosfor\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 182 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Magnezyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 59 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Kalsiyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 19 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Demir\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 1,0 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Çinko\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 1,1 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"B1 vitamini (tiamin)\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 0,25 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"B3 vitamini (niasin)\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 6,2 mg\"}]}, {\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Değerler 100 g içindir ve TürKomp (Ulusal Gıda Kompozisyon Veri Tabanı) ortalamalarından alınmıştır; ürünün kendi analizi değildir. Karbonhidrata lif dahil değildir. TürKomp kaydı: Bulgur, pilavlık, Gaziantep, 12.02.0058.\", \"italic\": true}]}]}"
+  },
+  {
+   "_secenek": "uzum-besni-sari",
+   "ownerId": "gid://shopify/Product/9327278096684",
+   "namespace": "custom",
+   "key": "nutritional_info",
+   "type": "rich_text_field",
+   "value": "{\"type\": \"root\", \"children\": [{\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Enerji\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 312 kcal / 1305 kJ\\n\\n\"}, {\"type\": \"text\", \"value\": \"Yağ\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 0,2 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Karbonhidrat\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 71,5 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Şekerler (glukoz ve fruktoz)\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 32,6 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Lif\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 7,2 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Protein\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 2,4 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Tuz\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 0,06 g\\n\\n\"}, {\"type\": \"text\", \"value\": \"Potasyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 969 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Kalsiyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 104 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Fosfor\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 70 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Magnezyum\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 45 mg\\n\\n\"}, {\"type\": \"text\", \"value\": \"Demir\", \"bold\": true}, {\"type\": \"text\", \"value\": \", 5,1 mg\"}]}, {\"type\": \"paragraph\", \"children\": [{\"type\": \"text\", \"value\": \"Değerler 100 g içindir ve TürKomp (Ulusal Gıda Kompozisyon Veri Tabanı) ortalamalarından alınmıştır; ürünün kendi analizi değildir. Karbonhidrata lif dahil değildir. TürKomp kaydı: Üzüm, siyah, çekirdekli, kuru, 09.02.0044.\", \"italic\": true}]}]}"
+  }
+ ],
+ "sil": [
+  {
+   "ownerId": "gid://shopify/Product/9327281832236",
+   "namespace": "custom",
+   "key": "nutritional_info"
+  },
+  {
+   "ownerId": "gid://shopify/Product/9327278850348",
+   "namespace": "custom",
+   "key": "nutritions"
+  },
+  {
+   "ownerId": "gid://shopify/Product/9327278096684",
+   "namespace": "custom",
+   "key": "nutritions"
+  },
+  {
+   "ownerId": "gid://shopify/Product/9321742795052",
+   "namespace": "custom",
+   "key": "nutritions"
+  },
+  {
+   "ownerId": "gid://shopify/Product/9327281832236",
+   "namespace": "custom",
+   "key": "nutritions"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+lahmacun tekrar HTTP Error 503: Service Temporarily Unavailable
+lahmacun tekrar HTTP Error 503: Service Temporarily Unavailable
+lahmacun tekrar HTTP Error 503: Service Temporarily Unavailable
+lahmacun: n=46 ortanca={'kcal': 229.0, 'yag': 6.75, 'doymus': 1.7, 'kh': 32.55, 'seker': 2.7, 'lif': 2.4, 'protein': 8.1, 'tuz': 1.31}
+    4251235821311 Lahmacun | kallavi | 247 8.5 34 8 1.4
+    8718247350254 Firat lahmacun | firat | 227 6.5 32.1 8.8 1.1
+    4040328083558 Findik lahmacun | Suntat | 168 0.9 28 9 1.2
+    8716221005701 Lahmacun | Wahid | 168 2.2 28 8.1 1.18
+    4026279922252 Lahmacun | Lekker anders | 293 11 40 8.19999980926514 None
+    8717545691106 Marhaba Pizza lahmacun | Marhaba | 227 6.5 32.1 8.8 1.0825
+kahke tekrar HTTP Error 503: Service Temporarily Unavailable
+kahke: n=0 ortanca={}
+sucuk-baharati: n=0 ortanca={}
+kofte-baharati: n=0 ortanca={}
+tavuk-baharati: n=0 ortanca={}
+salata-zahter tekrar HTTP Error 503: Service Temporarily Unavailable
+salata-zahter: n=1 ortanca={}
+    4260065877986 Zahter | None | 288 7.3 26.7 8.8 0
+uzum-sucuk: n=12 ortanca={'kcal': 406.0, 'yag': 13.0, 'doymus': 1.2, 'kh': 71.0, 'seker': 64.8, 'lif': 0.95, 'protein': 4.0, 'tuz': 0.03}
+    8693298040197 Cevizli sucuk | None | 363 11.7 66 2.9 0
+    8690777066129 Cevizli sucuk | Sera | 230 13 27 3 0.3
+    8697415554642 Nar aromalı cevizli sucuk | None | 447 16 71 4.9 0.1
+    8699495570109 Cevizli sucuk | None | 428 8.6 85 1.8 None
+    8697444211011 Cevizli Sucuk | None | 405 15 63.1 4.5 0
+    5411944364083 Cevizli pekmez sucuk | Sebahat | 452 13 80 3.1 0.03
+pestil: n=4 ortanca={'kcal': 391.0, 'yag': 9.14, 'doymus': 1.2, 'kh': 66.76, 'seker': 31.1, 'lif': 10.28, 'protein': 4.11, 'tuz': 0.32}
+    8680540150155 Muska pestil | Kral | 509 33.7999992370605 48.5999984741211 8.39999961853027 None
+    8699237142878 Rulo pestil | None | 369 5.29 77.55 3.01 0.3
+    8681078700737 Fındıklı Pestil | Gümüşhane | 413 13 68 5.2 None
+    3800501088371 Prune Pestil | None | 310 1.49 65.52 1.93 0.34
+fistik-ezmesi tekrar HTTP Error 503: Service Temporarily Unavailable
+fistik-ezmesi: n=1 ortanca={}
+    8695077161475 Antep Fıstığı Ezmesi | Harras | 474 27 42 13 0.1
+karisik-cerez tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-cerez: n=0 ortanca={}
+koruk tekrar HTTP Error 503: Service Temporarily Unavailable
+koruk tekrar HTTP Error 503: Service Temporarily Unavailable
+koruk tekrar HTTP Error 503: Service Temporarily Unavailable
+koruk: n=0 ortanca={}
+sarimsak-tursusu: n=0 ortanca={}
+karisik-tursu tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-tursu: n=0 ortanca={}
+sumak-eksisi tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak-eksisi tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak-eksisi: n=0 ortanca={}
+sumak tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak tekrar HTTP Error 503: Service Temporarily Unavailable
+sumak HATA
+mahlep tekrar HTTP Error 503: Service Temporarily Unavailable
+mahlep: n=0 ortanca={}
+firik: n=1 ortanca={}
+    8693374236131 Firik Bulgur | Yayla Gurme | 346 2.3 77 10 0.25
+kuru-kabak: n=0 ortanca={}
+kuru-patlican-biber tekrar HTTP Error 503: Service Temporarily Unavailable
+kuru-patlican-biber: n=0 ortanca={}
+karisik-salca tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-salca tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-salca tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-salca tekrar HTTP Error 503: Service Temporarily Unavailable
+karisik-salca HATA
+kahvalti-sos: n=0 ortanca={}
+pembe-biber tekrar HTTP Error 503: Service Temporarily Unavailable
+pembe-biber tekrar HTTP Error 503: Service Temporarily Unavailable
+pembe-biber tekrar HTTP Error 503: Service Temporarily Unavailable
+pembe-biber tekrar HTTP Error 503: Service Temporarily Unavailable
+pembe-biber HATA
+haspir: n=0 ortanca={}
+zeytinli-borek tekrar HTTP Error 503: Service Temporarily Unavailable
+zeytinli-borek: n=17 ortanca={'kcal': 270.0, 'yag': 17.0, 'doymus': 5.6, 'kh': 17.0, 'seker': 2.35, 'lif': 5.7, 'protein': 11.0, 'tuz': 2.45}
+    8690526011714 Eti Burçak Zeytinli |  | 462 20 59 8.5 3
+    8690526011929 Eti Form Domatesli Zeytinli ve Kekikli Bisküvi 40 G | Eti | 414 12 61 12 2.8
+    5414183155306 Mortadelle halal zeytinli dilim salam | Zahra | 270 24 2.5 11 2.6
+    8691397198542 Altın Çörek Zeytinli Kekikli | İHE, İstanbul Halk Ekmek | 256 3.4 40.9 13 0.8
+    4018342155308 Zeytinli dilim salam | Rif Anoual | 270 24 2.5 11 2.9
+    4260193515279 Zeytinli | None | 270 24 2.5 11 2.6
+pistachio-baklava: n=0 ortanca={}
+burma-kadayif tekrar HTTP Error 503: Service Temporarily Unavailable
+burma-kadayif: n=1 ortanca={}
+    8683508151928 Çikolata Diyarbakır'dan ilhamla Burma Kadayıf | Ülker Geleneksel Türk Tatlıları Seri | 537 36 50 9.9 0.26
+fitil-lokum: n=0 ortanca={}
+isot tekrar HTTP Error 503: Service Temporarily Unavailable
+isot tekrar HTTP Error 503: Service Temporarily Unavailable
+isot tekrar HTTP Error 503: Service Temporarily Unavailable
+isot tekrar HTTP Error 503: Service Temporarily Unavailable
+isot HATA

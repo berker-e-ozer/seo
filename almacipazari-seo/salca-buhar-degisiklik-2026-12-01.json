@@ -1,0 +1,18 @@
+{
+  "_not": "Kullanıcı kararı 2026-12-01: 'Tüm salça sayfaları buharda yoğunlaştırılır olsun'. Shopify'a YAZILMADI. Yükleme anında her alan yeniden çekilip yedeklenecek, sonra aşağıdaki birebir metin değişimi uygulanacak. Taslakların production/usage metinleri yeni-gonder-*.json içinde.",
+  "degisiklikler": [
+    {"handle": "biber-salca-aci-kavanoz", "id": "gid://shopify/Product/10251323048236", "status": "DRAFT", "alan": "descriptionHtml",
+     "eski": "acı kırmızı biberlerden benmari usulüyle hazırlanan", "yeni": "acı kırmızı biberlerden buharda yoğunlaştırılarak hazırlanan"},
+    {"handle": "biber-salca-tatli-kavanoz", "id": "gid://shopify/Product/15469593133356", "status": "DRAFT", "alan": "descriptionHtml",
+     "eski": "tatlı kırmızı biberlerden benmari usulüyle hazırlanan", "yeni": "tatlı kırmızı biberlerden buharda yoğunlaştırılarak hazırlanan"},
+    {"handle": "sivri-biber-salcasi", "id": "gid://shopify/Product/10251325964588", "status": "DRAFT", "alan": "descriptionHtml",
+     "eski": "<strong>sivri biberlerden</strong> benmari usulüyle yapılan", "yeni": "<strong>sivri biberlerden</strong> buharda yoğunlaştırılarak yapılan"},
+    {"handle": "domates-salcasi", "id": "gid://shopify/Product/9327270527276", "status": "ACTIVE", "alan": "custom.production",
+     "eski": "{\"type\":\"text\",\"value\":\"• \"},{\"type\":\"text\",\"value\":\"Vakumlu kazanlarda\",\"bold\":true},{\"type\":\"text\",\"value\":\" yoğunlaştırılır\\n\\n• Suyunu kaybederek \"}",
+     "yeni": "{\"type\":\"text\",\"value\":\"• Buharda yoğunlaştırılır\\n\\n• Suyunu kaybederek \"}"},
+    {"handle": "5li-salca-seti-yeni-sezon", "id": "gid://shopify/Product/15458960277804", "status": "ACTIVE", "alan": "custom.production",
+     "eski": "Ardından tuzla koyulaştırılarak salça kıvamına getirilir.", "yeni": "Ardından az tuzla buharda yoğunlaştırılarak salça kıvamına getirilir."}
+  ],
+  "zaten_buharda": ["biber-salca-aci", "biber-salca-tatli", "biber-salca-psikopat-aci", "ucu-bir-arada-salca-aci-biber-tatli-biber-domates"],
+  "kapsam_disi_not": "Aktif salça sayfalarında 'Laboratuvar analizleri uygulanır' ve 'Doğal İçerik' başlığı var; laboratuvar kuralı (yalnız pul biber ve Antep fıstığı) ile çelişiyor. Kullanıcı kararı 2026-12-01: çıkarılmayacak, dokunulmadı."
+}

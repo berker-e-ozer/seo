@@ -1,0 +1,9357 @@
+[
+ {
+  "handle": "dolmalik-biber-aci",
+  "title": "Dolmalık Biber Acı",
+  "kelime": 263,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-biber-tatli-kirmizi",
+  "title": "Dolmalık Biber Tatlı Kırmızı",
+  "kelime": 209,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (17 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-biber-tatli-topak",
+  "title": "Dolmalık Biber Tatlı Topak",
+  "kelime": 252,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-kabak-kosesefer-sakiz",
+  "title": "Dolmalık Kabak Kösesefer Sakız",
+  "kelime": 264,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kabak-kurusu-haylan-kabak-dogranmis",
+  "title": "Kabak Kurusu (Haylan Kabak) Doğranmış",
+  "kelime": 246,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-acur",
+  "title": "Dolmalık Acur",
+  "kelime": 263,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-ozel",
+  "title": "Antep Fıstık Özel (Hafif Kavrum)",
+  "kelime": 249,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "incir-ozel-xl",
+  "title": "İncir Özel XL",
+  "kelime": 259,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sirke-elma-500-cc",
+  "title": "Sirke Elma (500 cc)",
+  "kelime": 249,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 113 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sirke-alic-500-cc",
+  "title": "Sirke Alıç (500 cc)",
+  "kelime": 275,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "sirke-uzum-500-cc",
+  "title": "Sirke Üzüm (500 cc)",
+  "kelime": 270,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulgur-cig",
+  "title": "Bulgur Çiğ",
+  "kelime": 250,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 107 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulgur-koftelik",
+  "title": "Bulgur Köftelik",
+  "kelime": 234,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulgur-koftelik-esmer-siyah",
+  "title": "Bulgur Köftelik (Esmer-Siyah)",
+  "kelime": 251,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 133 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulgur-pilavlik-altin-iri",
+  "title": "Bulgur Pilavlık Altın İri",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulgur-pilavlik-altin-orta",
+  "title": "Bulgur Pilavlık Altın Orta",
+  "kelime": 227,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 108 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "firik-bulguru",
+  "title": "Firik Bulguru",
+  "kelime": 255,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "irmik",
+  "title": "İrmik",
+  "kelime": 243,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "kuru-fasulye-seker",
+  "title": "Kuru Fasulye Şeker",
+  "kelime": 262,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kuru-fasulye-dermeson",
+  "title": "Kuru Fasulye (Orijinal Dermeson)",
+  "kelime": 238,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "lolaz-borulce",
+  "title": "Lolaz Börülce",
+  "kelime": 224,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mas-fasulyesi-yerli",
+  "title": "Maş Fasulyesi Yerli",
+  "kelime": 257,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mercimek-corbalik-kirmizi",
+  "title": "Mercimek Çorbalık Kırmızı",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 109 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mercimek-pilavlik-antep",
+  "title": "Mercimek Pilavlık Antep",
+  "kelime": 225,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 115 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mercimek-yesil",
+  "title": "Mercimek Yeşil",
+  "kelime": 238,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "nohut-xl",
+  "title": "Nohut XXL",
+  "kelime": 249,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 116 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "nohut-yerli",
+  "title": "Nohut Yerli",
+  "kelime": 246,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pirinc-baldo-xl",
+  "title": "Pirinç Baldo Özel XL",
+  "kelime": 286,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 114 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pirinc-sariceltik",
+  "title": "Pirinç Sarıçeltik",
+  "kelime": 240,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 109 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pirinc-unu-yuvarlamalik",
+  "title": "Pirinç Unu (Yuvalamalık)",
+  "kelime": 249,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sehriye-kavrulmus-tel",
+  "title": "Şehriye Kavrulmuş Tel",
+  "kelime": 253,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 108 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "ada-cayi",
+  "title": "Ada Çayı",
+  "kelime": 290,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifalı\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "deve-gozu",
+  "title": "Deve Gözü",
+  "kelime": 278,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dut-pekmezi",
+  "title": "Dut Pekmezi",
+  "kelime": 251,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 114 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "keciboynuzu-pekmezi",
+  "title": "Keçiboynuzu Pekmezi",
+  "kelime": 248,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "nar-eksisi",
+  "title": "Nar Ekşisi (Yeni Mahsül)",
+  "kelime": 286,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-pekmezi-kati",
+  "title": "Üzüm Pekmezi Katı",
+  "kelime": 129,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (129 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tahin-helva-kakaolu",
+  "title": "Tahin Helva Kakaolu",
+  "kelime": 229,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 114 karakter"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (24 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-tursusu-acur",
+  "title": "Antep Turşusu Acur",
+  "kelime": 282,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kars-gobek-kasar-peynir",
+  "title": "Kars Göbek Kaşar Peynir",
+  "kelime": 208,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 137 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (21 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-peynir-salamura-tuzlu",
+  "title": "Antep Peynir Salamura Tuzlu",
+  "kelime": 244,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 137 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "lahmacun-narli-soganli",
+  "title": "Antep Usulü Nar Ekşili Soğanlı Lahmacun",
+  "kelime": 307,
+  "issues": [
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "baklava-1",
+  "title": "Baklava",
+  "kelime": 179,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "peynirli-borek-sekerli",
+  "title": "Antep Usulü Peynirli Börek Şekerli",
+  "kelime": 291,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zeytinyagli-sarma",
+  "title": "Antep Usulü Zeytinyağlı Sarma",
+  "kelime": 395,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zeytinyagli-dolma",
+  "title": "Antep Usulü Zeytinyağlı Dolma",
+  "kelime": 333,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "biber-salca-psikopat-aci",
+  "title": "Biber Salça Psikopat Acı (YENİ SEZON)",
+  "kelime": 321,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 130 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bademici-cig-yerli-xl-1",
+  "title": "Bademiçi Çiğ Yerli XL",
+  "kelime": 236,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "biber-salca-aci",
+  "title": "Biber Salça Acı (YENİ SEZON)",
+  "kelime": 303,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "domates-salcasi",
+  "title": "Domates Salçası (YENİ SEZON)",
+  "kelime": 287,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ucu-bir-arada-salca-aci-biber-tatli-biber-domates",
+  "title": "Üçü Bir Arada Salça (Acı Biber, Tatlı Biber, Domates Karışık) (YENİ SEZON)",
+  "kelime": 334,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "atom-sus-biber",
+  "title": "Atom Süs Biber",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (19 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-kabak-haylan",
+  "title": "Dolmalık Kabak Haylan",
+  "kelime": 254,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolmalik-patlican",
+  "title": "Dolmalık Patlıcan",
+  "kelime": 243,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bamya-kurusu",
+  "title": "Bamya Kurusu",
+  "kelime": 258,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "domates-kurusu",
+  "title": "Domates Kurusu",
+  "kelime": 213,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (18 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "patlican-kurusu-dogranmis-bork",
+  "title": "Patlıcan Kurusu Doğranmış Börk",
+  "kelime": 247,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-aci-ev-tipi",
+  "title": "Pul Biber Acı Ev Tipi",
+  "kelime": 208,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ipek-pul-biber-aci",
+  "title": "İpek Pul Biber Acı",
+  "kelime": 198,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "psikopat-pul-biber-cok-aci",
+  "title": "Psikopat Pul Biber (Çok Acı)",
+  "kelime": 200,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 133 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-tatli-ev-tipi",
+  "title": "Pul Biber Tatlı Ev Tipi",
+  "kelime": 201,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 137 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "toz-biber-aci",
+  "title": "Toz Biber Acı",
+  "kelime": 182,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "isot-biber-orta-aci",
+  "title": "İsot Biber Orta Acı",
+  "kelime": 175,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "toz-biber-tatli",
+  "title": "Toz Biber Tatlı",
+  "kelime": 184,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-agacalti-ben",
+  "title": "Antep Fıstık Ağaçaltı Ben",
+  "kelime": 262,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-siirt-asi",
+  "title": "Antep Fıstık Siirt Aşı",
+  "kelime": 256,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 124 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-klasik",
+  "title": "Antep Fıstık Klasik",
+  "kelime": 127,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (127 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-kiracagi-sari-dokme",
+  "title": "Antep Fıstık Kıracağı (Pirinç Döküm)",
+  "kelime": 162,
+  "issues": [
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (24 kelime)"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-super-secme",
+  "title": "Antep Fıstık Süper Seçme",
+  "kelime": 145,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (145 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-ici-gulic",
+  "title": "Antep Fıstık İçi Güliç",
+  "kelime": 245,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (14 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-ici-kusgozu",
+  "title": "Antep Fıstık İçi Kuşgözü",
+  "kelime": 235,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (11 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "fistik-ezmesi-sivi-kahvaltilik",
+  "title": "Fıstık Ezmesi Sıvı-Kahvaltılık",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (22 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Yazım",
+    "D",
+    "Metinde uzun tire (— –) var"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "muska-antep-fistikli",
+  "title": "Köy Muska Antep Fıstıklı",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (21 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-sucuk-fistikli",
+  "title": "Üzüm Sucuk Fıstıklı",
+  "kelime": 301,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Yazım",
+    "D",
+    "Metinde uzun tire (— –) var"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ay-cekirdek-siyah-dakota-xl",
+  "title": "Ay Çekirdek Siyah Tuzsuz, Dakota XL",
+  "kelime": 251,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (20 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "badem-sekeri",
+  "title": "Badem Şekeri",
+  "kelime": 233,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (19 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bademici-kavrulmus-yerli-xl",
+  "title": "Bademiçi Kavrulmuş Yerli XL",
+  "kelime": 251,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 132 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bugday-cerezi-gavurga",
+  "title": "Buğday Çerezi Gavurga",
+  "kelime": 269,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "cevizici",
+  "title": "Ceviziçi Özel",
+  "kelime": 245,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama başka üründe de aynı"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "findikici-giresun-cig",
+  "title": "Fındıkiçi Giresun Çiğ",
+  "kelime": 258,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 94 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "findikici-giresun-kavrulmus",
+  "title": "Fındıkiçi Giresun Kavrulmuş",
+  "kelime": 253,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 103 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kaju-cig",
+  "title": "Kaju Çiğ XL",
+  "kelime": 231,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 120 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karisik-antep-cerezi",
+  "title": "Karışık Antep Çerezi",
+  "kelime": 268,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karpuz-cekirdek-kavrulmus-xl",
+  "title": "Karpuz Çekirdek Kavrulmuş XL",
+  "kelime": 240,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 107 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kendir-tohumu-kavrulmus",
+  "title": "Kendir Tohumu Kavrulmuş",
+  "kelime": 303,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"mucize\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "leblebi-citir",
+  "title": "Leblebi Çıtır",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "leblebi-sari-tuzlu",
+  "title": "Leblebi Sarı Tuzlu",
+  "kelime": 243,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 98 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "leblebi-tuzsuz-dagli",
+  "title": "Leblebi Tuzsuz Dağlı XL",
+  "kelime": 214,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 103 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kaju-firinda-kavrulmus-kabuklu-xl-1",
+  "title": "Kaju Fırında Kavrulmuş Kabuklu XL",
+  "kelime": 267,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ceviz-kabuklu-maras-ozel",
+  "title": "Ceviz Kabuklu Özel (Yeni Mahsül)",
+  "kelime": 266,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yer-fistigi-kavrulmus-tuzsuz-xl",
+  "title": "Yer Fıstığı Kavrulmuş XL",
+  "kelime": 250,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dut-beyaz",
+  "title": "Dut Beyaz",
+  "kelime": 245,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 124 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "dut-beyaz-cekirdeksiz-ozel",
+  "title": "Dut Beyaz Özel",
+  "kelime": 256,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 126 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "erik-kurusu-siyah-cekirdeksiz",
+  "title": "Erik Kurusu Siyah Çekirdeksiz (Yeni Mahsül)",
+  "kelime": 253,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 104 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hurma-acve-ozel-xl-1",
+  "title": "Hurma Acve Özel XL",
+  "kelime": 272,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 132 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hurma-medine-mebrum-ozel",
+  "title": "Hurma Medine Mebrum Özel",
+  "kelime": 181,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 129 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama başka üründe de aynı"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "incir-duble",
+  "title": "İncir Duble",
+  "kelime": 252,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kayisi-gunkurusu",
+  "title": "Kayısı Günkurusu",
+  "kelime": 240,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 129 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kayisi-gunkurusu-ozel-xl",
+  "title": "Kayısı Günkurusu Özel XL",
+  "kelime": 240,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 110 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "cir-kayisi",
+  "title": "Çir Kayısı",
+  "kelime": 178,
+  "issues": [
+   [
+    "Görsel",
+    "O",
+    "1/4 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kayisi-sari-ozel",
+  "title": "Kayısı Sarı Özel XL",
+  "kelime": 261,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 133 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-antep-karasi",
+  "title": "Üzüm Antep Karası",
+  "kelime": 139,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 22 karakter (tema eki ile 38)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (139 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-besni-sari",
+  "title": "Üzüm Besni Sarı",
+  "kelime": 270,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"bağışıklık\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"tedavi\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-cekirdeksiz-ozbek",
+  "title": "Üzüm Çekirdeksiz Siyah  XXXL",
+  "kelime": 137,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (137 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-cekirdeksiz-pilavlik",
+  "title": "Üzüm Çekirdeksiz Pilavlık",
+  "kelime": 261,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 109 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-kilis-karasi-xl",
+  "title": "Üzüm Kilis Karası XL",
+  "kelime": 134,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (134 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "3/3 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-sari-cekirdeksiz-izmir",
+  "title": "Üzüm Sarı Çekirdeksiz İzmir",
+  "kelime": 261,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 101 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bamya-tohumu",
+  "title": "Bamya Tohumu",
+  "kelime": 227,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (18 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "biberiye",
+  "title": "Biberiye",
+  "kelime": 234,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 139 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Yazım",
+    "D",
+    "Metinde uzun tire (— –) var"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "corekotu",
+  "title": "Çörekotu",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 138 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifalı\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"mucize\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"bağışıklık\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sirke-form-500-cc",
+  "title": "Sirke Form (500 cc)",
+  "kelime": 307,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 105 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sirke-vitamin-500-cc",
+  "title": "Sirke Vitamin (500 cc)",
+  "kelime": 274,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 117 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bugday-asurelik-dogme",
+  "title": "Buğday Aşurelik Döğme",
+  "kelime": 227,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "un-baklavalik",
+  "title": "Un Baklavalık",
+  "kelime": 265,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ihlamur-cicegi",
+  "title": "Ihlamur Çiçeği",
+  "kelime": 273,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 117 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"bağışıklık\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kiraz-sapi",
+  "title": "Kiraz Sapı",
+  "kelime": 245,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "papatya",
+  "title": "Papatya",
+  "kelime": 239,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 133 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "rezene",
+  "title": "Rezene",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yesil-cay-seylan",
+  "title": "Yeşil Çay - Seylan",
+  "kelime": 267,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Yazım",
+    "D",
+    "Metinde uzun tire (— –) var"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "seylan-cayi-klasik-kacak",
+  "title": "Seylan Çayı Klasik Kaçak",
+  "kelime": 262,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 125 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "seylan-cayi-mevlana",
+  "title": "Seylan Çayı Özel",
+  "kelime": 249,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "misir-puskulu",
+  "title": "Mısır Püskülü",
+  "kelime": 248,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 120 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "seylan-cayi-barut",
+  "title": "Seylan Çayı Barut",
+  "kelime": 256,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sinameki",
+  "title": "Sinameki",
+  "kelime": 281,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 124 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"organik\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"şifa\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zahter-cayi",
+  "title": "Zahter Çayı",
+  "kelime": 130,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 26 karakter (tema eki ile 42)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 129 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (130 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tahin-helva-fistikli",
+  "title": "Tahin Helva Fıstıklı",
+  "kelime": 261,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 116 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tahin-helvasi-sade",
+  "title": "Tahin Helvası Sade",
+  "kelime": 241,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (24 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "andiz-pekmezi-630-gr",
+  "title": "Andız Pekmezi",
+  "kelime": 261,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 109 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "siyah-zeytin-tas-baski-xl",
+  "title": "Siyah Zeytin Taş Baskı XL",
+  "kelime": 264,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-tursusu-karisik",
+  "title": "Antep Turşusu Karışık",
+  "kelime": 291,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 135 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-tursusu-topak-biber",
+  "title": "Antep Turşusu Topak Biber",
+  "kelime": 287,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 125 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "corbalik-antep-tarhana",
+  "title": "Çorbalık Antep Tarhana",
+  "kelime": 252,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "beyaz-peynir-klasik-sirdan-mayali",
+  "title": "Beyaz Peynir Klasik Şırdan Mayalı",
+  "kelime": 205,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 115 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (24 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "siyah-zeytin-koy-selesi",
+  "title": "Siyah Zeytin Köy Selesi",
+  "kelime": 110,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 28 karakter (tema eki ile 44)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 118 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (110 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sadeyag",
+  "title": "Sadeyağ",
+  "kelime": 250,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kars-eski-kasar-peynir",
+  "title": "Kars Eski Küflü Kaşar Peyniri",
+  "kelime": 225,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tulum-peynir-erzincan",
+  "title": "Tulum Peynir Erzincan",
+  "kelime": 194,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 113 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Yazım",
+    "D",
+    "Metinde uzun tire (— –) var"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-peyniri-taze-tuzsuz-inek",
+  "title": "İnek Antep Peyniri Taze (Çok Az Tuzlu, Vakumlu Paket)",
+  "kelime": 233,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "6/6 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "biber-salca-tatli",
+  "title": "Biber Salça Tatlı (YENİ SEZON)",
+  "kelime": 296,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "defne-yapragi",
+  "title": "Defne Yaprağı",
+  "kelime": 263,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-et-kofte-baharati",
+  "title": "Özel Et Köfte Baharatı",
+  "kelime": 240,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "haspir-safran",
+  "title": "Haspir Safran",
+  "kelime": 218,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (15 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Görsel",
+    "O",
+    "1/6 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hashas-mavi",
+  "title": "Haşhaş Mavi",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hindistan-cevizi-tam-yagli",
+  "title": "Hindistan Cevizi Tam Yağlı",
+  "kelime": 245,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kakao-ozel",
+  "title": "Kakao Özel",
+  "kelime": 270,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karabiber-toz",
+  "title": "Karabiber Toz",
+  "kelime": 199,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (23 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karanfil",
+  "title": "Karanfil",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "keciboynuzu-toz",
+  "title": "Keçiboynuzu Toz",
+  "kelime": 213,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (15 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kekik",
+  "title": "Kekik",
+  "kelime": 115,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 18 karakter (tema eki ile 34)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (115 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kekik-top-bilye",
+  "title": "Kekik (Top Bilye)",
+  "kelime": 217,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (21 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kendir-tohumu-cig",
+  "title": "Kendir Tohumu Çiğ",
+  "kelime": 222,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "keten-tohumu",
+  "title": "Keten Tohumu",
+  "kelime": 276,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"mucize\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kimyon-tane",
+  "title": "Kimyon Tane",
+  "kelime": 228,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kimyon-toz",
+  "title": "Kimyon Toz",
+  "kelime": 246,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kisnis",
+  "title": "Kişniş",
+  "kelime": 243,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 103 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kori",
+  "title": "Köri",
+  "kelime": 234,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 116 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kuru-nane",
+  "title": "Kuru Nane",
+  "kelime": 221,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 113 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "limonlu-melisa-1",
+  "title": "Limonlu Melisa",
+  "kelime": 242,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "limon-tuzu",
+  "title": "Limon Tuzu",
+  "kelime": 208,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (4 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Görsel",
+    "O",
+    "3/3 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "mahlep",
+  "title": "Mahlep Toz",
+  "kelime": 213,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (22 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mate-cayi",
+  "title": "Mate Çayı",
+  "kelime": 122,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 29 karakter (tema eki ile 45)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (122 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "muskat-hint-cevizi",
+  "title": "Muskat Hint Cevizi",
+  "kelime": 238,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 120 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "susam-kabuklu",
+  "title": "Susam Kabuklu",
+  "kelime": 239,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sumak-tane",
+  "title": "Sumak Tane",
+  "kelime": 231,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 99 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sumak-toz",
+  "title": "Sumak Toz Tohumsuz İpek",
+  "kelime": 215,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 108 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "susam",
+  "title": "Susam",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 107 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tarcin-toz",
+  "title": "Tarçın Toz",
+  "kelime": 236,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 112 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tarhun",
+  "title": "Tarhun",
+  "kelime": 105,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 15 karakter (tema eki ile 31)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 126 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (105 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-tavuk-baharati",
+  "title": "Özel Tavuk Baharatı",
+  "kelime": 129,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 28 karakter (tema eki ile 44)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 124 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (129 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "3/3 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzerlik",
+  "title": "Üzerlik",
+  "kelime": 228,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yenibahar-tane",
+  "title": "Yenibahar Tane",
+  "kelime": 226,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 106 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yenibahar-toz",
+  "title": "Yenibahar Toz",
+  "kelime": 262,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 111 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zencefil-tane",
+  "title": "Zencefil Tane",
+  "kelime": 226,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 114 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zencefil-toz",
+  "title": "Zencefil Toz",
+  "kelime": 229,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zerdecal-tane",
+  "title": "Zerdeçal Tane",
+  "kelime": 230,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 110 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zerdecal-toz",
+  "title": "Zerdeçal Toz",
+  "kelime": 226,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "lahmacun",
+  "title": "Antep Usulü Lahmacun",
+  "kelime": 341,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-kare-baklava",
+  "title": "Özel Kare Baklava",
+  "kelime": 171,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "havuc-dilimi",
+  "title": "Havuç Dilimi Baklava",
+  "kelime": 179,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 121 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kuru-baklava",
+  "title": "Kuru Baklava",
+  "kelime": 179,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-kuru-baklava",
+  "title": "Özel Kuru Baklava",
+  "kelime": 172,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 126 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-karisik-baklava",
+  "title": "Özel Karışık Baklava",
+  "kelime": 182,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 27 karakter (tema eki ile 43)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-sobiyet",
+  "title": "Özel Şöbiyet",
+  "kelime": 150,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bulbul-yuvasi",
+  "title": "Bülbül Yuvası",
+  "kelime": 172,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 29 karakter (tema eki ile 45)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 126 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yaprak-sobiyet",
+  "title": "Yaprak Şöbiyet",
+  "kelime": 157,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "dolama",
+  "title": "Dolama",
+  "kelime": 164,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 28 karakter (tema eki ile 44)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 125 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "cevizli-baklava",
+  "title": "Cevizli Baklava",
+  "kelime": 164,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 26 karakter (tema eki ile 42)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 119 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "midye-baklava",
+  "title": "Midye Baklava",
+  "kelime": 165,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 29 karakter (tema eki ile 45)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "burmali-kadayif",
+  "title": "Burmalı Kadayıf",
+  "kelime": 166,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 130 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sobiyet",
+  "title": "Şöbiyet",
+  "kelime": 158,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karisik-baklava",
+  "title": "Karışık Baklava",
+  "kelime": 172,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 128 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "peynirli-borek-sebzeli",
+  "title": "Antep Usulü Peynirli Börek Sebzeli",
+  "kelime": 288,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 131 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "karabiber-tane",
+  "title": "Karabiber Tane",
+  "kelime": 221,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (23 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hazir-kahve-gold",
+  "title": "Hazır Kahve Gold",
+  "kelime": 253,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "keciboynuzu-tane",
+  "title": "Keçiboynuzu Tane",
+  "kelime": 221,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (19 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "zeytinli-borek",
+  "title": "Antep Usulü Zeytinli Börek (Kıymalı ve Cevizli)",
+  "kelime": 310,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-sucuk-cevizli",
+  "title": "Üzüm Sucuk Cevizli (Yeni Sezon)",
+  "kelime": 297,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 135 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak/riskli ifade: \"antioksidan\""
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kabak-cekirdek-ozel-xl",
+  "title": "Kabak Çekirdek Özel XL",
+  "kelime": 273,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 113 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Görsel",
+    "O",
+    "2/5 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sarimsak-tursusu",
+  "title": "Sarımsak Turşusu",
+  "kelime": 281,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 120 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "fistik-ezmesi-sargili",
+  "title": "Fıstık Ezmesi Sargılı",
+  "kelime": 236,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (21 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-kahkesi",
+  "title": "Antep Kahkesi",
+  "kelime": 234,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sumak-eksisi",
+  "title": "Sumak Ekşisi (Yeni Sezon)",
+  "kelime": 269,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (19 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ozel-kahvaltilik-zahter",
+  "title": "Özel Kahvaltılık Zahter",
+  "kelime": 228,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (21 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "fitil-lokum-bol-fistikli",
+  "title": "Fitil Lokum Bol Fıstıklı",
+  "kelime": 278,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sucuk-baharati",
+  "title": "Sucuk Baharatı",
+  "kelime": 262,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kaju-firinda-kavrulmus-kabuksuz-xl",
+  "title": "Kaju Fırında Kavrulmuş Kabuksuz XL",
+  "kelime": 288,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 138 karakter"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yesil-zeytin-cekirdeksiz",
+  "title": "Yeşil Zeytin Çekirdeksiz (Acı Suyunda)",
+  "kelime": 323,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pilavlik-yer-fistigi",
+  "title": "Pilavlık Yer Fıstığı",
+  "kelime": 237,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (18 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "antep-fistik-ici-toz",
+  "title": "Antep Fıstık İçi Toz",
+  "kelime": 236,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 134 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (13 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "taze-antep-ben-fistik",
+  "title": "Taze Antep Ben Fıstık",
+  "kelime": 115,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 123 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (115 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "4/4 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "okula-merhaba-paketi",
+  "title": "Çiğ Çerez ve Meyve Karışımı",
+  "kelime": 116,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 125 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (116 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "2/2 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kars-taze-kasar-peynir",
+  "title": "Kars Taze Kaşar Peynir",
+  "kelime": 210,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 118 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (23 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "cennet-hurmasi",
+  "title": "Cennet Hurması",
+  "kelime": 271,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 129 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama başka üründe de aynı"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "icli-kofte",
+  "title": "Antep Usulü İçli Köfte",
+  "kelime": 423,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 46 karakter (tema eki ile 62)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 117 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "Görsel",
+    "O",
+    "4/4 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ramazan-kahkesi",
+  "title": "Ramazan Kahkesi",
+  "kelime": 375,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Uyum",
+    "Y",
+    "Yasak ifade: \"laboratuvar\""
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "keci-antep-peyniri-taze-cok-az-tuzlu-vakumlu",
+  "title": "Keçi Koyun Antep Peyniri Taze (Çok Az Tuzlu, Vakumlu Paket)",
+  "kelime": 264,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 132 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "6/6 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ay-cekirdegi-ici-cig",
+  "title": "Ay Çekirdeği İçi Çiğ",
+  "kelime": 176,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bakla",
+  "title": "Kuru Bakla",
+  "kelime": 161,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bugday",
+  "title": "Buğday",
+  "kelime": 167,
+  "issues": [
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (23 kelime)"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "chia-tohumu",
+  "title": "Chia Tohumu",
+  "kelime": 264,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "corek-otu-bali",
+  "title": "Çörek Otu Balı",
+  "kelime": 196,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "eksili-ufak-kofte",
+  "title": "Ekşili Ufak Köfte",
+  "kelime": 243,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "file-badem",
+  "title": "File Badem",
+  "kelime": 180,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "fistikli-sekerli-borek",
+  "title": "Fıstıklı Şekerli Börek",
+  "kelime": 257,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "havuclu-tursu",
+  "title": "Havuçlu Turşu",
+  "kelime": 184,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "hibiskus",
+  "title": "Hibiskus",
+  "kelime": 175,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "himalaya-tuzu-iri",
+  "title": "Himalaya Tuzu İri",
+  "kelime": 185,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kabak-cekirdegi-ici",
+  "title": "Kabak Çekirdeği İçi",
+  "kelime": 175,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kabuk-tarcin",
+  "title": "Tarçın Kabuk",
+  "kelime": 215,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "seylan-tarcini-kabuk",
+  "title": "Seylan Tarçını Kabuk",
+  "kelime": 206,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "bademici-cig-kabuksuz",
+  "title": "Bademiçi Çiğ Kabuksuz",
+  "kelime": 185,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kakule",
+  "title": "Kakule",
+  "kelime": 200,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "luks-karisik-cerez",
+  "title": "Lüks Karışık Çerez",
+  "kelime": 189,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "ay-cekirdek-siyah-tuzlu-dakota-xl",
+  "title": "Ay Çekirdek Siyah Tuzlu, Dakota XL",
+  "kelime": 177,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kinoa",
+  "title": "Kinoa",
+  "kelime": 177,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kirik-leblebi",
+  "title": "Kırık Leblebi",
+  "kelime": 176,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kirmizi-karabiber",
+  "title": "Kırmızı Karabiber",
+  "kelime": 184,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "koruk-tursusu",
+  "title": "Koruk Turşusu",
+  "kelime": 100,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 25 karakter (tema eki ile 41)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 120 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (100 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "5/5 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "koy-leblebisi",
+  "title": "Köy Leblebisi",
+  "kelime": 194,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 114 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kusburnu",
+  "title": "Kuşburnu",
+  "kelime": 231,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "lavanta",
+  "title": "Lavanta",
+  "kelime": 169,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "leblebi-sekeri",
+  "title": "Leblebi Şekeri",
+  "kelime": 175,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "lor-boregi",
+  "title": "Lor Böreği",
+  "kelime": 271,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mahlep-tane",
+  "title": "Mahlep Tane",
+  "kelime": 195,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "menengic",
+  "title": "Menengiç",
+  "kelime": 182,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "menengic-kahvesi-macun",
+  "title": "Menengiç Kahvesi Macun",
+  "kelime": 195,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kirmizi-cin-biber-kurusu",
+  "title": "Kırmızı Cin Biber Kurusu",
+  "kelime": 200,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mor-reyhan",
+  "title": "Mor Reyhan",
+  "kelime": 179,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "nar-sirkesi",
+  "title": "Nar Sirkesi",
+  "kelime": 209,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 108 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "salata-baharati",
+  "title": "Salata Baharatı",
+  "kelime": 201,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 111 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sarimsak-tozu",
+  "title": "Sarımsak Tozu",
+  "kelime": 198,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "sogan-tozu",
+  "title": "Soğan Tozu",
+  "kelime": 175,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "suzme-cicek-bali",
+  "title": "Süzme Çiçek Balı",
+  "kelime": 181,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "tahin",
+  "title": "Tahin Cam Kavanoz",
+  "kelime": 185,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "himalaya-tuzu-toz",
+  "title": "Himalaya Tuzu Toz",
+  "kelime": 180,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "turk-kahvesi",
+  "title": "Türk Kahvesi",
+  "kelime": 121,
+  "issues": [
+   [
+    "SEO başlık",
+    "O",
+    "SEO başlık 27 karakter (tema eki ile 43)"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (121 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "3/3 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "uzum-pekmezi-sivi",
+  "title": "Üzüm Pekmezi Sıvı",
+  "kelime": 136,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (136 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "3/3 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "asma-yapragi",
+  "title": "Asma Yaprağı",
+  "kelime": 171,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yesil-karabiber",
+  "title": "Yeşil Karabiber",
+  "kelime": 184,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yesil-zeytin-cekirdekli",
+  "title": "Yeşil Zeytin Çekirdekli (Acı Suyunda)",
+  "kelime": 188,
+  "issues": [
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "yuvalama",
+  "title": "Yuvalama",
+  "kelime": 164,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 126 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "4/4 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "aci-pul-biber-seti",
+  "title": "Acı Pul Biber Seti  (Ev Tipi Acı, İpek Acı, Psikopat Acı)",
+  "kelime": 159,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biberle-tanisma-seti-7li",
+  "title": "Pul Biberle Tanışma Seti (7li Set)",
+  "kelime": 183,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "mangal-seti",
+  "title": "Mangal Seti (Et Baharatı, Tavuk Baharatı, Acı Pul Biber, Kekik ve Karabiber)",
+  "kelime": 168,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 127 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "1/3 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-aci-ev-tipi-cam-baharatlik-100gr",
+  "title": "Pul Biber Acı Ev Tipi (Cam Baharatlık 100gr)",
+  "kelime": 151,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-tatli-ev-tipi-cam-baharatlik-100gr",
+  "title": "Pul Biber Tatlı Ev Tipi (Cam Baharatlık 100gr)",
+  "kelime": 150,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-psikopat-aci-cam-baharatlik-100gr",
+  "title": "Pul Biber Psikopat Acı (Cam Baharatlık 100gr)",
+  "kelime": 144,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (144 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "pul-biber-ipek-aci-cam-baharatlik-100gr",
+  "title": "Pul Biber İpek Acı (Cam Baharatlık 100gr)",
+  "kelime": 150,
+  "issues": [
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "toz-biber-aci-cam-baharatlik-100gr",
+  "title": "Toz Biber Acı (Cam Baharatlık 100gr)",
+  "kelime": 138,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 135 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (138 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "toz-biber-tatli-cam-baharatlik-100gr",
+  "title": "Toz Biber Tatlı (Cam Baharatlık 100gr)",
+  "kelime": 138,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 136 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (138 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "fistikli-kurabiye",
+  "title": "Fıstıklı Kurabiye",
+  "kelime": 0,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "Açıklama çok kısa (0 kelime)"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "\"Nasıl Hazırlanır\" (custom.production) boş"
+   ],
+   [
+    "İçerik",
+    "O",
+    "\"Nerede Kullanılır\" (custom.usage) boş"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (0 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Görsel",
+    "Y",
+    "Görsel yok"
+   ],
+   [
+    "Site yapısı",
+    "Y",
+    "Hiçbir koleksiyonda değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "cevizici-ozel-maras",
+  "title": "Ceviziçi Özel Maraş",
+  "kelime": 175,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama başka üründe de aynı"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "5li-salca-seti-yeni-sezon",
+  "title": "5'li Salça Seti (2 Acı Biber + 2 Tatlı Biber + 1 Domates, 1'er Kg) (YENİ SEZON)",
+  "kelime": 150,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 124 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "O",
+    "4/4 görselde alt metin boş"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ },
+ {
+  "handle": "kirmizi-erik",
+  "title": "Kırmızı Erik",
+  "kelime": 129,
+  "issues": [
+   [
+    "Meta açıklama",
+    "O",
+    "Meta açıklama 122 karakter"
+   ],
+   [
+    "Meta açıklama",
+    "D",
+    "Meta açıklamada harekete geçiren cümle yok"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (129 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "D",
+    "H3 başlıkların çoğu soru biçiminde değil"
+   ],
+   [
+    "Görsel",
+    "Y",
+    "Görsel yok"
+   ],
+   [
+    "Site yapısı",
+    "Y",
+    "Hiçbir koleksiyonda değil"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ],
+   [
+    "Stok",
+    "O",
+    "Stok 0, sayfa \"tükendi\" görünüyor"
+   ]
+  ]
+ },
+ {
+  "handle": "tatli-i̇sot",
+  "title": "Tatlı İsot Biber",
+  "kelime": 55,
+  "issues": [
+   [
+    "SEO başlık",
+    "Y",
+    "SEO başlığı boş; ürün adı kullanılıyor"
+   ],
+   [
+    "Meta açıklama",
+    "Y",
+    "Meta açıklama boş"
+   ],
+   [
+    "İçerik",
+    "Y",
+    "\"Nasıl Hazırlanır\" (custom.production) boş"
+   ],
+   [
+    "İçerik",
+    "O",
+    "\"Nerede Kullanılır\" (custom.usage) boş"
+   ],
+   [
+    "İçerik",
+    "O",
+    "Toplam metin ince (55 kelime)"
+   ],
+   [
+    "AI-SEO",
+    "O",
+    "Açıklama tanım cümlesiyle başlamıyor"
+   ],
+   [
+    "Görsel",
+    "O",
+    "1/1 görselde alt metin boş"
+   ],
+   [
+    "İç bağlantı",
+    "D",
+    "Açıklamada iç bağlantı yok"
+   ],
+   [
+    "Merchant",
+    "D",
+    "Ürün tipi boş"
+   ]
+  ]
+ }
+]

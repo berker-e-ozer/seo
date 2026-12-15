@@ -1,0 +1,257 @@
+{
+ "_eslesme": {
+  "dolmalik-kabak-kosesefer-sakiz": [
+   "GENEL",
+   "kuru-kabak",
+   "G",
+   "hesap: taze kabak kaydı kurutmaya ölçeklendi",
+   "100g"
+  ],
+  "kabak-kurusu-haylan-kabak-dogranmis": [
+   "GENEL",
+   "kuru-kabak",
+   "G",
+   "hesap: taze kabak kaydı kurutmaya ölçeklendi",
+   "100g"
+  ],
+  "dolmalik-kabak-haylan": [
+   "GENEL",
+   "kuru-kabak",
+   "G",
+   "hesap: taze kabak kaydı kurutmaya ölçeklendi",
+   "100g"
+  ],
+  "dolmalik-acur": [
+   "GENEL",
+   "kuru-acur",
+   "G",
+   "hesap: taze acur kaydı kurutmaya ölçeklendi",
+   "100g"
+  ],
+  "limon-tuzu": [
+   "GENEL",
+   "limon-tuzu",
+   "G",
+   "sitrik asit",
+   "100g"
+  ],
+  "bugday-cerezi-gavurga": [
+   "TK",
+   755,
+   "Y",
+   "kavrulmuş buğday kaydı yok; aşurelik buğday",
+   "100g"
+  ],
+  "sumak-toz": [
+   "GENEL",
+   "sumak",
+   "G",
+   "literatür: kurutulmuş sumak",
+   "100g"
+  ],
+  "sumak-tane": [
+   "GENEL",
+   "sumak",
+   "G",
+   "literatür: kurutulmuş sumak",
+   "100g"
+  ],
+  "mahlep": [
+   "GENEL",
+   "mahlep",
+   "G",
+   "literatür: mahlep çekirdeği",
+   "100g"
+  ],
+  "bamya-tohumu": [
+   "GENEL",
+   "bamya-tohumu",
+   "G",
+   "literatür: bamya tohumu",
+   "100g"
+  ],
+  "haspir-safran": [
+   "GENEL",
+   "haspir",
+   "G",
+   "literatür: aspir taç yaprağı (Cafaro 2025)",
+   "100g"
+  ],
+  "papatya": [
+   "GENEL",
+   "papatya-kuru",
+   "G",
+   "literatür: kuru papatya, satışa sunulduğu hâl",
+   "100g"
+  ],
+  "misir-puskulu": [
+   "GENEL",
+   "misir-puskulu-kuru",
+   "G",
+   "literatür: kuru mısır püskülü, satışa sunulduğu hâl",
+   "100g"
+  ],
+  "ucu-bir-arada-salca-aci-biber-tatli-biber-domates": [
+   "GENEL",
+   "uclu-salca",
+   "G",
+   "hesap: satıcı oranı (gizli)",
+   "100g"
+  ],
+  "karisik-antep-cerezi": [
+   "GENEL",
+   "antep-cerezi",
+   "G",
+   "hesap: satıcı oranı (gizli)",
+   "100g"
+  ]
+ },
+ "kuru-kabak": {
+  "deger": {
+   "kcal": 288,
+   "kj": 1217,
+   "yag": 3.8,
+   "kh": 39.7,
+   "lif": 26.1,
+   "protein": 10.9,
+   "seker": 33.3,
+   "tuz": 0.05
+  },
+  "url": "https://turkomp.tarimorman.gov.tr/food-kabak-yazlik-sakiz-acik-yesil-198",
+  "kaynak": "TürKomp 'Kabak, yazlık, sakız, açık yeşil' taze kaydından hesap (taze üründe su %94,4, kuru üründe %10 kabul edildi, katsayı 16,01)"
+ },
+ "kuru-acur": {
+  "deger": {
+   "kcal": 320,
+   "kj": 1338,
+   "yag": 6.8,
+   "kh": 44.1,
+   "lif": 21.1,
+   "protein": 9.5,
+   "seker": 33.3,
+   "tuz": 0.39
+  },
+  "url": "https://turkomp.tarimorman.gov.tr/food-acur-204",
+  "kaynak": "TürKomp 'Acur' taze kaydından hesap (taze üründe su %93,8, kuru üründe %10 kabul edildi, katsayı 14,54)"
+ },
+ "limon-tuzu": {
+  "deger": {
+   "kcal": 300,
+   "kj": 1300,
+   "yag": 0,
+   "kh": 0,
+   "seker": 0,
+   "lif": 0,
+   "protein": 0,
+   "tuz": 0
+  },
+  "kaynak": "ürün sitrik asittir; enerji Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği md.36(1) ve Ek-10 çevrim faktörüyle (asitler 3 kcal/g) hesaplandı",
+  "url": ""
+ },
+ "sumak": {
+  "deger": {
+   "kcal": 472,
+   "kj": 1984,
+   "yag": 18.7,
+   "protein": 4.7,
+   "kh": 71.2
+  },
+  "kaynak": "kurutulmuş sumak meyvesi analizi (Molecules 2022, PMC9414570): yağ %18,74, protein %4,69, karbonhidrat %71,21 (farkla, lif dahil)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9414570/"
+ },
+ "mahlep": {
+  "deger": {
+   "kcal": 526,
+   "kj": 2198,
+   "yag": 31.8,
+   "protein": 27.7,
+   "kh": 32.4
+  },
+  "kaynak": "piyasa mahlep çekirdeği analizi (Güven ve ark. 2023): yağ %31,80, protein %27,70, karbonhidrat %32,36 (lif dahil)",
+  "url": ""
+ },
+ "bamya-tohumu": {
+  "deger": {
+   "kcal": 342,
+   "kj": 1441,
+   "yag": 6.9,
+   "protein": 22.7,
+   "kh": 42.7,
+   "lif": 9.2
+  },
+  "kaynak": "üç bamya çeşidinin tohum analizi ortalaması (Olasan ve ark., GRES): yağ %6,91, protein %22,69, lif %9,17, karbonhidrat %42,74",
+  "url": "https://hspublishing.org/GRES/article/download/246/201/304"
+ },
+ "pembe-biber": {
+  "deger": {
+   "kcal": 391,
+   "kj": 1632,
+   "yag": 25.1,
+   "protein": 10.0,
+   "kh": 31.2
+  },
+  "kaynak": "Schinus terebinthifolia meyvesi analizi (PMC11254949): yağ %25,15, protein %10,04, karbonhidrat %31,21",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11254949/"
+ },
+ "haspir": {
+  "deger": {
+   "kcal": 312,
+   "kj": 1312,
+   "yag": 3.9,
+   "protein": 14.9,
+   "kh": 42.7,
+   "lif": 23.5
+  },
+  "kaynak": "aspir taç yaprağı analizi (Cafaro ve ark. 2025, Front Plant Sci, PMC12679661): kuru maddede protein %16,2, yağ %4,2, ham lif %25,6, kül %7,6; hava kurusu yaprakta %8 nem kabul edildi, karbonhidrat farkla",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679661/"
+ },
+ "papatya-kuru": {
+  "deger": {
+   "kcal": 402,
+   "kj": 1702,
+   "yag": 5.8,
+   "protein": 12.6,
+   "kh": 74.9
+  },
+  "kaynak": "kurutulmuş papatya çiçeği analizi (Almosawi 2020, Matricaria chamomilla): nem %2,86, protein %12,63, yağ %5,82, kül %3,81; karbonhidrat farkla (lif dahil)",
+  "url": "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20219822560"
+ },
+ "misir-puskulu-kuru": {
+  "deger": {
+   "kcal": 268,
+   "kj": 1116,
+   "yag": 0.3,
+   "protein": 17.6,
+   "kh": 28.6,
+   "lif": 40.0
+  },
+  "kaynak": "mısır püskülü yakın bileşimi (Hasanudin ve ark. 2012, Molecules, PMC6268265): nem %9,65, kül %3,91, yağ %0,29, protein %17,6, ham lif %40; karbonhidrat farkla",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268265/"
+ },
+ "uclu-salca": {
+  "deger": {
+   "kcal": 107,
+   "kj": 450,
+   "yag": 0.5,
+   "kh": 21.4,
+   "lif": 2.8,
+   "protein": 3.1,
+   "tuz": 0.72
+  },
+  "url": "",
+  "kaynak": "TürKomp biber salçası ve domates salçası kayıtlarından ürünün karışım oranına göre hesaplanmıştır"
+ },
+ "antep-cerezi": {
+  "deger": {
+   "kcal": 454,
+   "kj": 1892,
+   "yag": 24.1,
+   "kh": 38.0,
+   "lif": 10.1,
+   "protein": 18.6,
+   "tuz": 0.07
+  },
+  "url": "",
+  "kaynak": "menengiç (Özcan 2004, J Sci Food Agric), TürKomp aşurelik buğday ve leblebi, USDA kendir tohumu (FDC 170148) kayıtlarından ürünün karışım oranına göre hesaplanmıştır"
+ }
+}

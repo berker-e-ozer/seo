@@ -1,0 +1,27 @@
+canli 275 sonuc 163 yedek 275 yedek alanlari ['id', 'handle', 'descriptionHtml', 'seo', 'p', 'u', 'media'] eksik set() yeni set()
+{'seo', 'production', 'descriptionHtml', 'handle', 'id', 'usage', 'alts'}
+FARK desc keciboynuzu-pekmezi [('llanıyoruz. Afiyet olsun.\xa0</p>', 'llanıyoruz. Afiyet olsun. </p>')]
+FARK desc nar-eksisi [('inizde afiyetle kullanın.\xa0</p>\n<p>\xa0</p>\n<', 'inizde afiyetle kullanın. </p>\n<p> </p>\n<'), ('iyetle kullanın.\xa0</p>\n<p>\xa0</p>\n<p>\xa0</p>\n<', 'iyetle kullanın. </p>\n<p> </p>\n<p> </p>\n<'), ('llanın.\xa0</p>\n<p>\xa0</p>\n<p>\xa0</p>\n<p>\xa0</p>', 'llanın. </p>\n<p> </p>\n<p> </p>\n<p> </p>'), ('/p>\n<p>\xa0</p>\n<p>\xa0</p>\n<p>\xa0</p>', '/p>\n<p> </p>\n<p> </p>\n<p> </p>')]
+FARK desc findikici-giresun-cig [('leri sunmaya çalışıyoruz.\xa0</span><span>Ka', 'leri sunmaya çalışıyoruz. </span><span>Ka'), ('fındığımızda</span><span>\xa0herhangi bir ko', 'fındığımızda</span><span> herhangi bir ko')]
+FARK desc dut-beyaz [('i unutmayın. Afiyet olsun\xa0</p>', 'i unutmayın. Afiyet olsun </p>')]
+FARK desc kayisi-sari-ozel [('a işleminden geçiriyoruz.\xa0<span data-mce-', 'a işleminden geçiriyoruz. <span data-mce-'), ('-mce-fragment="1"></span>\xa0Ürünlerimizde h', '-mce-fragment="1"></span> Ürünlerimizde h'), ('z. Şimdiden afiyet olsun.\xa0<br>', 'z. Şimdiden afiyet olsun. <br>')]
+FARK desc sirke-form-500-cc [('leri sunmaya çalışıyoruz.\xa0<span data-mce-', 'leri sunmaya çalışıyoruz. <span data-mce-'), ('verir.</span><br></p>\n<p>\xa0</p>', 'verir.</span><br></p>\n<p> </p>')]
+FARK desc tahin-helva-fistikli [('ırlıyoruz.</span></p>\n<p>\xa0</p>', 'ırlıyoruz.</span></p>\n<p> </p>')]
+FARK desc andiz-pekmezi-630-gr [('dilir. Andız Pekmezimizde\xa0</span>herhangi bir ko', 'dilir. Andız Pekmezimizde herhangi bir ko')]
+FARK desc sadeyag [('şmak için hemen tıklayın.\xa0</span></p>', 'şmak için hemen tıklayın. </span></p>')]
+FARK desc muskat-hint-cevizi [('ında da kullanılmaktadır.\xa0 Ürünlerimizde ', 'ında da kullanılmaktadır.  Ürünlerimizde '), ('hazırlıyoruz.<br></p>\n<p>\xa0</p>', 'hazırlıyoruz.<br></p>\n<p> </p>')]
+FARK desc kabak-cekirdek-ozel-xl [('zırlıyoruz. Afiyet olsun.\xa0<br></p>', 'zırlıyoruz. Afiyet olsun. <br></p>')]
+FARK desc sucuk-baharati [(' yöntemlerini uygulayarak\xa0 yetiştiriyoruz', ' yöntemlerini uygulayarak  yetiştiriyoruz')]
+karsilastirilan 1202 fark 12
+--- iddia taramasi
+antep-fistik-ozel p | ayıt altına alınır. Paketleme öncesinde uygulanan laboratuvar analizleri ve kalite kontrol testleri
+antep-fistik-ozel u | ayabilirsiniz. Modern Mutfakta Kahvaltı kaseleri, enerji atıştırmalıkları ve lüks pastacılık sunuml
+antep-fistik-agacalti-ben p | enebilir üretim sistemi  kapsamında takip edilir. Laboratuvar analizleri ve kalite kontrol testleri
+antep-fistik-siirt-asi p | ayıt altına alınır. Paketleme öncesinde uygulanan laboratuvar analizleri ve kalite kontrol testleri
+antep-fistik-ici-gulic p | krobiyolojik ve aflatoksin analizlerini  kapsayan laboratuvar kontrolleriyle izlenir. Şeffaf ve izl
+antep-fistik-ici-kusgozu p | esinde  aflatoksin ve saflık testlerini  kapsayan laboratuvar analizlerinden geçirilir. Uygun koşul
+muska-antep-fistikli u | rlanan  ikram tabaklarının  zarif bir parçasıdır. Enerji Veren Atıştırmalık Olarak Yüksek besin değe
+uzum-sucuk-fistikli seo | Fıstıklı üzüm sucuğu ile doğal ve enerji dolu bir tatlı keyfi yaşayın. Katkısız lezze
+kaju-firinda-kavrulmus-kabuklu-xl-1 u | ridir. Atıştırmalık Olarak Gün içinde doyurucu ve enerji veren bir ara öğün olarak tüketilebilir. Ku
+tahin-helvasi-sade u | rda Dilimlenerek çay saatlerinde veya gün içinde  enerji veren bir atıştırmalık  olarak tüketilebili
+kusburnu p | lınca bu tüyler suya geçer ve süzülmeden içilirse boğazı kaşındırır. Tülbent ya da çok ince göz

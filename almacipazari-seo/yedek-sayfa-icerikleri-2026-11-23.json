@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "id": "gid://shopify/Page/139529847084",
+      "title": "İptal ve İade",
+      "handle": "iptal-ve-iade",
+      "templateSuffix": "",
+      "updatedAt": "2025-03-26T08:48:04Z",
+      "body": "<div id=\"divIcerik\" class=\"ticiContainer pageContainer\" data-mce-fragment=\"1\">\n<div id=\"mainHolder_divBlocks\" data-mce-fragment=\"1\">\n<div id=\"divCenterBlock\" class=\"centerCount col-sm-12 Middle\" data-mce-fragment=\"1\">\n<div data-mce-fragment=\"1\">\n<p data-mce-fragment=\"1\">TTK gereğince gıda maddeleri, içecekler veya diğer günlük tüketim maddeleri için cayma hakkı bulunmamaktadır. Ancak biz ürünlerimize ve hizmetimize çok güveniyoruz.</p>\n<p data-mce-fragment=\"1\">Bu yüzden ürünlerin lezzeti ile alakalı herhangi bir memnuniyetsizlikte anında iade alıyoruz. İade için iletişim sayfamızda yer alan telefonlarımızdan veya e-posta göndererek bize ulaşabilirsiniz.</p>\n</div>\n</div>\n</div>\n</div>"
+    },
+    {
+      "id": "gid://shopify/Page/139529978156",
+      "title": "İletişim",
+      "handle": "iletisim",
+      "templateSuffix": "",
+      "updatedAt": "2026-01-03T08:51:08Z",
+      "body": "<p data-mce-fragment=\"1\">İstediğiniz konuda bilgi almak veya iletişime geçmek için aşağıdaki adres, telefon, e-posta veya sosyal medya hesaplarımızdan bizlere ulaşabilirsiniz.</p>\n<p data-mce-fragment=\"1\"> </p>\n<ul data-mce-fragment=\"1\">\n<li data-mce-fragment=\"1\">\n<strong data-mce-fragment=\"1\">Adres :<span data-mce-fragment=\"1\"> </span></strong>Budak Mahallesi Ali Fuat Cebesoy Bulvarı Çınar Apt. No:58, 27060 Şehitkamil/Gaziantep</li>\n<li data-mce-fragment=\"1\">\n<strong data-mce-fragment=\"1\">WhatsApp İletişim Hattı :</strong>+90 532 650 8090</li>\n<li data-mce-fragment=\"1\">\n<strong data-mce-fragment=\"1\">Tel :<span data-mce-fragment=\"1\"> </span></strong>0(342) 321 1213    </li>\n<li data-mce-fragment=\"1\">\n<strong data-mce-fragment=\"1\">Mail Adresleri :</strong> <span data-mce-fragment=\"1\"> </span><a href=\"mailto:info@example.com\" data-mce-fragment=\"1\">destek@almacipazari.com.tr</a> </li>\n<li data-mce-fragment=\"1\">\n<i data-mce-fragment=\"1\"></i><strong data-mce-fragment=\"1\">Çalışma Saatleri :</strong><span data-mce-fragment=\"1\"> </span>09:00 - 20:00</li>\n<li data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Instagram :<span data-mce-fragment=\"1\"> </span><a href=\"https://www.instagram.com/almacipazari/\" data-mce-fragment=\"1\">@almacipazari</a></strong></li>\n<li data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Facebook :<span data-mce-fragment=\"1\"> </span><a href=\"https://www.facebook.com/almacipazari/\" data-mce-fragment=\"1\">almacipazari</a></strong></li>\n</ul>"
+    },
+    {
+      "id": "gid://shopify/Page/154297827628",
+      "title": "Colections_Of_Colections",
+      "handle": "koleksiyonlar",
+      "templateSuffix": "colections_of_colections",
+      "updatedAt": "2026-04-25T19:49:26Z",
+      "body": "<p>Koleksiyonlarımızın en geniş seçkisini keşfedin.</p>"
+    }
+  ],
+  "policies": [
+    {
+      "id": "gid://shopify/ShopPolicy/43744493868",
+      "type": "REFUND_POLICY",
+      "title": "Para iade politikası",
+      "url": "https://checkout.shopify.com/87600759084/policies/43744493868.html?locale=tr",
+      "body": "<p>TTK gereğince gıda maddeleri, içecekler veya diğer günlük tüketim maddeleri için cayma hakkı bulunmamaktadır. Ancak biz ürünlerimize ve hizmetimize çok güveniyoruz.</p>\n<p>Bu yüzden ürünlerin lezzeti ile alakalı herhangi bir memnuniyetsizlikte anında iade alıyoruz. İade için iletişim sayfamızda yer alan telefonlarımızdan veya e-posta göndererek bize ulaşabilirsiniz.</p>"
+    }
+  ]
+}

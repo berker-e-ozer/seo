@@ -1,0 +1,30 @@
+# SEO başlık ve açıklamaları v2 (24 ürün), 2026-12-01
+
+seo-audit kuralları: başlık 33-43 karakter (tema ' – Almacı Pazarı' ekler, toplam 50-60), açıklama 150-160 karakter, gramaj ve harekete geçiren cümle. Durum: onay bekliyor.
+
+| Ürün | SEO başlık | SEO açıklama |
+|---|---|---|
+| Ay Çekirdek Siyah Tuzlu, Dakota XL | Dakota Ay Çekirdeği Siyah Tuzlu XL Fiyatı (41) | İri taneli siyah Dakota XL ay çekirdeği, tuzlu kavrulmuş. Çay, maç ve film saatlerinde kolay çitlenir. 1 kg, 500 g ve 250 g paket seçenekleriyle sipariş verin. (159) |
+| Basmati Pirinç | Basmati Pirinç 1 kg Fiyatı, Uzun Taneli (39) | Uzun ve ince taneli, kokulu basmati pirinç. Piştiğinde taneleri birbirine yapışmaz; tane tane pilav ve biryani için uygundur. 1 kg paket. Hemen sipariş verin. (158) |
+| Chia Tohumu | Chia Tohumu Fiyatı, 250 g ile 1 kg Paket (40) | Sütte ya da yoğurtta bekletilince jel kıvamı alan chia tohumu. Chia puding, yulaf ve smoothie için kullanılır. 250 g, 500 g ve 1 kg paketle sipariş verin. (154) |
+| Çörek Otu Balı | Çörek Otu Balı 630 g Cam Kavanoz Fiyatı (39) | Kovanları çörek otu tarlalarında duran arıların yaptığı bal, 630 g cam kavanozda. Tohum eklenmez; koyu rengi ve belirgin tadı çiçekten gelir. Sipariş verin. (156) |
+| Hurma Medine Mebrum Küçük | Mebrum Hurma Küçük Tane Fiyatı, Medine (38) | Medine hurması olarak bilinen Mebrum çeşidinin küçük taneli olanı; tadı iri Mebrum ile aynıdır. İftarda ve kahve yanında. 1 kg ve 500 g paket. Sipariş verin. (157) |
+| Hurma Medjul Özel | Medjoul (Medjul) Hurma İri Tane Fiyatı (38) | İri, yumuşak ve etli Medjoul hurma. Tek başına, içi cevizle doldurularak ya da şekersiz ev tatlılarında kullanılır. 1 kg ve 500 g paket. Hemen sipariş verin. (157) |
+| Isırgan Tohumu | Isırgan Tohumu Fiyatı, 250 g ile 1 kg Paket (43) | Isırgan otunun kurutulmuş küçük tohumu. Yoğurt, yulaf ve salatanın üzerine serpilir, ekmek hamuruna katılır. 1 kg, 500 g ve 250 g paketle sipariş verin. (152) |
+| Kinoa | Kinoa 1 kg Fiyatı, Pilavlık ve Salatalık (40) | Tahıl gibi pişirilen kinoa. Soğuk suda yıkanıp 1 ölçüye 2 ölçü suyla yaklaşık 15 dakikada pişer; salata ve pilav için. 1 kg paket. Hemen sipariş verin. (151) |
+| Kırık Leblebi | Kırık Leblebi Fiyatı, Leblebi Tozu İçin (39) | Kavurma ve elemede ikiye ayrılan leblebi taneleri; tadı bütün leblebiyle aynıdır. Leblebi tozu, helva ve kurabiye için. 1 kg, 500 g ve 250 g. Sipariş verin. (156) |
+| Kırmızı Cin Biber Kurusu | Kırmızı Cin Biber Kurusu Fiyatı, Bütün (38) | Küçük ve acı kırmızı cin biberinin kurusu, bütün olarak. Tencere yemeğine, kızdırma yağına ve turşuya acılık verir. 100 g ile 1 kg arası paket. Sipariş verin. (158) |
+| Leblebi Şekeri | Leblebi Şekeri Fiyatı, 500 g ve 1 kg Paket (42) | Şeker şurubuyla kat kat kaplanmış çıtır leblebi. Bayram, düğün ve misafir ikramlarında şekerlikte sunulur. 1 kg ve 500 g paket. Bayram öncesi sipariş verin. (156) |
+| Lüks Karışık Çerez | Lüks Karışık Çerez: Kaju, Badem, Fındık (39) | Kaju, badem, fındık ve Antep fıstığından oluşan lüks karışık çerez; leblebi ya da ay çekirdeği gibi dolgu yok. 1 kg ve 500 g paket. Hemen sipariş verin. (152) |
+| Kabuklu Makadamya Fındığı | Kabuklu Makademya (Makadamya) Fındığı (37) | Sert kabuğunda çentik açılmış makademya fındığı; açacakla kolayca açılır. Kabuk içinde kaldığı için tazeliğini uzun korur. 1 kg, 500 g ve 250 g. Sipariş verin. (159) |
+| Mor Reyhan Çayı | Mor Reyhan Çayı Fiyatı, Kurutulmuş Yaprak (41) | Mor yapraklı fesleğenin kurutulmuş yaprak ve çiçekleri. Demlenince mor-kırmızı, fesleğen kokulu bir bitki çayı olur. 100 g ile 1 kg arası paket. Sipariş verin. (159) |
+| Sarımsak Tozu | Sarımsak Tozu Fiyatı, İnce Öğütülmüş (36) | Kurutulup ince öğütülmüş sarımsak. Bir diş sarımsak yerine yaklaşık 1/8 çay kaşığı yeter; marinasyon, köfte ve soslarda. 1 kg, 500 g, 250 g. Sipariş verin. (155) |
+| Seylan Tarçını Kabuk | Seylan (Seylon) Tarçını Kabuk Fiyatı (36) | Sri Lanka'dan ince ve kat kat kabuklu Seylan tarçını. Kokusu yumuşaktır, evde kolay öğütülür; sütlü tatlı ve kahvede kullanılır. 100 g ile 1 kg. Sipariş verin. (159) |
+| Soğan Tozu | Soğan Tozu Fiyatı, İnce Öğütülmüş Soğan (39) | Kurutulup ince öğütülmüş soğan. Köfte harcına su bırakmadan soğan tadı verir; 1 yemek kaşığı 1 orta boy soğana denk gelir. 1 kg, 500 g, 250 g. Sipariş verin. (157) |
+| Tam Yağlı Süt Tozu | Tam Yağlı Süt Tozu Fiyatı, 250 g ile 1 kg (41) | Suyu buharlaştırılarak toz hâline getirilmiş tam yağlı süt. Kek, kurabiye, ekmek ve sütlü tatlılarda kullanılır. 1 kg, 500 g ve 250 g paket. Sipariş verin. (155) |
+| Yer Fıstığı İçi Kavrulmuş, Az Tuzlu | Yer Fıstığı İçi Kavrulmuş Az Tuzlu Fiyatı (41) | Kabuğu ayrılmış, kavrulmuş ve az tuzlu yer fıstığı; 100 gramında yaklaşık 1 ila 2 g tuz var. Çerez ve fıstık ezmesi için. 1 kg, 500 g, 250 g. Sipariş verin. (156) |
+| Biber Salça Acı (Cam Kavanoz) | Acı Biber Salçası Cam Kavanoz 1,1 kg (36) | Acı kırmızı biberden buharda yoğunlaştırılarak yapılan az tuzlu acı biber salçası, yaklaşık 1,1 kg cam kavanozda. Açınca buzdolabında saklayın. Sipariş verin. (158) |
+| Biber Salça Tatlı (Cam Kavanoz) | Tatlı Biber Salçası Cam Kavanoz 1,1 kg (38) | Tatlı kırmızı biberden buharda yoğunlaştırılarak yapılan az tuzlu, acısız biber salçası, yaklaşık 1,1 kg cam kavanozda. Yemeğe renk verir. Hemen sipariş verin. (159) |
+| Sivri Biber Salçası | Sivri Biber Salçası Fiyatı, Acı ve Tatlı (40) | Sivri biberden buharda yoğunlaştırılarak yapılan biber salçası; acı ve tatlı seçenekli. Yemekte, ezmede ve kahvaltıda kullanılır. 1 kg ve 500 g. Sipariş verin. (159) |
+| Türk Çayı Mayıs Özel Hasat | İlk Hasat Mayıs Çayı, Türk Çayı 500 g (37) | Doğu Karadeniz'de yılın ilk sürgünlerinden toplanan mayıs hasadı siyah Türk çayı. Demlikte 10 ila 15 dakika demlenir. 500 g paket. Hemen sipariş verin. (151) |
+| Hibiskus | Hibiskus Çayı Fiyatı, Kurutulmuş Çiçek (38) | Hibiskus bitkisinin kurutulmuş kırmızı çiçek kapları. Demlenince koyu kırmızı, ekşimsi bir çay olur; sıcak ya da soğuk içilir. 100 g ile 1 kg. Sipariş verin. (157) |

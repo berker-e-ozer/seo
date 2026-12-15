@@ -1,0 +1,127 @@
+dolmalik-biber-aci | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-biber-tatli-kirmizi | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-biber-tatli-topak | desc | Yemeklerinize yöresel bir tat eklemek ve sofralarımıza lezzet katmak için ürünümüzü sepete ekleyebilirsiniz.
+dolmalik-biber-tatli-topak | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-kabak-kosesefer-sakiz | p | Toz ve yabancı maddelerden arındırılır
+kabak-kurusu-haylan-kabak-dogranmis | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-acur | p | Toz ve yabancı maddelerden titizlikle arındırılır
+incir-ozel-xl | p | Yabancı maddelerden arındırma
+bulgur-pilavlik-altin-orta | p | Hasat edilen buğdaylar yabancı maddelerden arındırılır ve büyük kazanlarda haşlanır.
+firik-bulguru | p | Kurutulan taneler, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır ve dikkatle elenir.
+kuru-fasulye-seker | p | Modern ve hijyenik üretim tesislerine ulaştırılan ürünler; taş, toz ve kusurlu tanelerden arındırılmak üzere hassas ayırıcı sistemlerden geçirilir.
+kuru-fasulye-seker | u | Kemikli et veya sade yağ ile hazırlanan kuru fasulye yemeklerinde sıkça kullanılır.
+kuru-fasulye-dermeson | p | Toplanan fasulyeler hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+mas-fasulyesi-yerli | p | Toplanan maş fasulyeleri, hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+mercimek-corbalik-kirmizi | p | Hasat edilen mercimekler önce yabancı maddelerden arındırılır.
+mercimek-pilavlik-antep | p | Hasat edilen mercimekler önce taş, toz ve yabancı maddelerden arındırılır.
+mercimek-yesil | p | Kurutulan mercimekler, hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+nohut-xl | p | Kurutulan nohutlar, hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+nohut-xl | u | Etli nohut yahnisi ve kemikli etle pişirilen tencere yemeklerinde sıkça kullanılır.
+nohut-yerli | p | Toplanan nohutlar hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+nohut-yerli | u | Kemikli etli nohut yemekleri ve lebeniye çorbası gibi tariflerde sıkça kullanılır.
+pirinc-sariceltik | p | Ardından pirinç taneleri taş, toz ve yabancı maddelerden arındırılır.
+pirinc-unu-yuvarlamalik | p | Hasat edilen pirinçler önce taş, toz ve yabancı maddelerden arındırılır ve öğütme için hazırlanır.
+ada-cayi | p | Sap ve yabancı maddelerden arındırma
+deve-gozu | p | Sap ve yabancı maddelerden arındırma
+antep-peynir-salamura-tuzlu | desc | Katkı maddesi ve koruyucu eklemiyoruz.
+zeytinyagli-sarma | alt | Yakından görünüm salamura asma yaprağı, damarsız ince yapısı ve altın sarısı rengiyle bilinen, kolay sarılan sultaniye yaprak.
+biber-salca-aci | p | Biberler yıkanır ve tohumlarından arındırılır
+biber-salca-aci | u | Lahmacun harcı, içli köfte içi, kısır ve dolma harçlarında lezzeti güçlendiren önemli bir bileşen olarak yer alır.
+ucu-bir-arada-salca-aci-biber-tatli-biber-domates | p | Sebzeler yıkanır ve çekirdeklerinden arındırılır
+atom-sus-biber | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-kabak-haylan | p | Toz ve yabancı maddelerden arındırılır
+dolmalik-patlican | p | Toz ve yabancı maddelerden arındırılır
+bamya-kurusu | p | Toz ve yabancı maddelerden arındırılır
+domates-kurusu | p | Toz ve yabancı maddelerden arındırılır
+patlican-kurusu-dogranmis-bork | p | Toz ve yabancı maddelerden arındırılır
+antep-fistik-agacalti-ben | p | Toplanan meyveler, geleneksel üretim hassasiyetiyle dış kabuklarından nazikçe arındırılır.
+antep-fistik-siirt-asi | p | Arındırma ve Kurutma Süreci
+antep-fistik-siirt-asi | p | Geleneksel üretim hassasiyetiyle fıstıklar dış kabuklarından arındırılır.
+antep-fistik-ici-gulic | p | İşleme ve Arındırma Süreci
+antep-fistik-ici-gulic | p | Fıstıklar dış kabuklarından nazikçe arındırılır.
+antep-fistik-ici-kusgozu | p | Üretim süreci, taze fıstıkların dış kabuklarından özenle arındırılması ve iç kısmın zedelenmeden çıkarılmasıyla başlar.
+antep-fistik-ici-kusgozu | u | Sunumu güçlendirir, aromayı net hissettirir.
+ay-cekirdek-siyah-dakota-xl | p | Kurutulan çekirdekler, hijyen standartlarına uygun tesislerde toz, toprak ve boş tanelerden arındırılır.
+bademici-kavrulmus-yerli-xl | p | Taş ve yabancı maddelerden arındırma
+bugday-cerezi-gavurga | p | Buğdaylar elenerek yabancı maddelerden arındırılır
+findikici-giresun-cig | p | Ardından fındık içleri kabuk parçalarından ve yabancı maddelerden arındırılır.
+karisik-antep-cerezi | p | Kavrulan yemişler, hijyen standartlarına uygun tesislerde taş, toz ve kusurlu tanelerden arındırılır.
+karpuz-cekirdek-kavrulmus-xl | p | Taş ve yabancı maddelerden arındırma
+kendir-tohumu-kavrulmus | p | Tohumlar elenerek yabancı maddelerden arındırılır
+ceviz-kabuklu-maras-ozel | p | Kurutulan cevizler hijyen standartlarına uygun tesislerde boyutlarına göre kalibre edilir ve kabuk kusurlarından arındırılır.
+yer-fistigi-kavrulmus-tuzsuz-xl | p | Taş ve yabancı maddelerden arındırma
+dut-beyaz | desc | Hemen tıklayıp sepetinize eklemeyi unutmayın.
+dut-beyaz | p | Yabancı maddelerden arındırma
+dut-beyaz-cekirdeksiz-ozel | p | Yabancı maddelerden arındırma
+erik-kurusu-siyah-cekirdeksiz | u | Doğal yöntemlerle kurutulan ve lif açısından zengin yapısıyla bilinen siyah erik kurusu çekirdeksiz, mutfakta çok yönlü kullanım alanına sahip değerli bir meyvedir.
+hurma-acve-ozel-xl-1 | p | Toz ve yabancı maddelerden arındırma
+hurma-medine-mebrum-ozel | u | Toplanan hurmalar yabancı maddelerden arındırılır ve boyut ile kaliteye göre ayrılır.
+incir-duble | p | Yabancı maddelerden arındırma
+incir-duble | p | UV ışık altında aflatoksin kontrolünden geçirilir
+kayisi-sari-ozel | p | Yabancı maddelerden arındırma
+uzum-cekirdeksiz-pilavlik | p | Sap ve yabancı maddelerden arındırma
+uzum-sari-cekirdeksiz-izmir | p | Sap ve yabancı maddelerden arındırma
+bamya-tohumu | p | Tohumlar elenerek yabancı maddelerden arındırılır
+bugday-asurelik-dogme | p | Hasat edilen buğdaylar, hijyen standartlarına uygun tesislerde kabuklarından nazikçe ayrılır ve yabancı maddelerden arındırılır.
+un-baklavalik | p | Hasat edilen buğdaylar önce yabancı maddelerden arındırılır ve öğütme için hazırlanır.
+un-baklavalik | p | Bu işlem sırasında buğdayın en saf ve nişasta açısından zengin endosperm kısmı ayrıştırılarak ince yapılı un elde edilir.
+ihlamur-cicegi | p | Sap ve yabancı maddelerden arındırma
+kiraz-sapi | p | Sapların yabancı maddelerden arındırılması
+papatya | p | Sap ve yabancı maddelerden arındırma
+rezene | p | Kurutulan tohumlar, hijyen standartlarına uygun üretim tesislerinde elenerek yabancı maddelerden arındırılır.
+misir-puskulu | p | Toz ve yabancı maddelerden arındırma
+tahin-helvasi-sade | p | Karışım ve Kürekleme Süreci
+siyah-zeytin-tas-baski-xl | p | Yabancı maddelerden arındırılır
+sadeyag | u | Tereyağının süt tortularından arındırılmasıyla elde edilen sade yağ, yüksek yanma noktası ve yoğun aroması sayesinde mutfakta birçok farklı yemekte kullanılır.
+biber-salca-tatli | p | Biberler yıkanır ve çekirdeklerinden arındırılır
+ozel-et-kofte-baharati | u | Izgara et terbiyesinde ve etli dolma içlerinde aromayı güçlendirir.
+haspir-safran | p | Kurutma ve Arındırma Süreci
+haspir-safran | p | Hijyen standartlarına uygun tesislerde elenerek yabancı maddelerden arındırılır ve canlı rengi korunur.
+hashas-mavi | p | Mekanik eleme ve hava temizleme yöntemleriyle yabancı maddelerden arındırılır.
+kakao-ozel | u | Doğru dozda kullanıldığında lezzeti baskınlaştırmadan güçlendirir.
+karabiber-toz | p | Kurutulan taneler, yabancı maddelerden arındırılarak hijyen standartlarına uygun tesislerde işlenir.
+karabiber-toz | u | Toz karabiber, yemeğin tadını bastırmadan güçlendirmek için tercih edilen temel bir baharattır.
+karanfil | p | Kurutma ve Arındırma Süreci
+karanfil | p | Kurutulan tomurcuklar, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+kekik-top-bilye | p | Kurutulan kekikler, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+kendir-tohumu-cig | p | Kendir tohumu, bitkisel protein ve Omega yağ asitleri açısından zengin bir kaynaktır.
+kendir-tohumu-cig | p | Modern ve hijyen standartlarına uygun tesislerde tohumlar yabancı maddelerden arındırılır.
+keten-tohumu | p | Toplanan tohumlar, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır ve hassas eleme sistemlerinden geçirilir.
+keten-tohumu | u | Omega-3 ve lif açısından zengin keten tohumu, hem geleneksel hem modern tariflerde kullanılan bir tohumdur.
+kimyon-tane | p | Kurutulan tohumlar, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+kimyon-toz | p | Kurutulan kimyon tohumları, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+kimyon-toz | u | Lahmacun iç harcında ve kebap marinasyonlarında etin tadını dengeleyerek aromayı güçlendirir.
+kisnis | p | Tohumlar sap ve yapraklardan özenle ayrılarak yabancı maddelerden arındırılır.
+kori | p | Seçilen baharatlar hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+kuru-nane | p | Üretim süreci, taze nanelerin toplanması ve yabancı otlardan arındırılmasıyla başlar.
+limonlu-melisa-1 | p | Sap ve yabancı maddelerden arındırma
+mahlep | p | Kurutulan mahlep tohumları, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+sumak-tane | p | Kurutulan sumak taneleri, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+susam | p | Toplanan tohumlar, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır.
+tarcin-toz | u | Kek, kurabiye ve elmalı tatlılarda aromayı güçlendirmek için tercih edilir.
+uzerlik | p | Toplanan üzerlik tohumları, hijyen standartlarına uygun tesislerde toz, toprak ve bitki kalıntılarından arındırılır.
+uzerlik | u | Bu uygulama evlerde hoş bir koku oluşturmak ve ortamı arındırmak amacıyla tercih edilir.
+yenibahar-tane | p | Kurutulan yenibahar taneleri, hijyen standartlarına uygun tesislerde yabancı maddelerden arındırılır ve sınıflandırılır.
+yenibahar-toz | p | Toplanan meyveler yabancı maddelerden arındırılır
+yenibahar-toz | u | Kebaplar, fırın yemekleri ve et marinasyonlarında aromayı güçlendirmek için tercih edilir.
+zencefil-tane | p | Toplanan rizomlar topraktan arındırılarak temizlenir ve işleme sürecine alınır.
+zencefil-toz | p | Üretim süreci, taze köklerin topraktan arındırılarak temizlenmesiyle başlar.
+zerdecal-tane | p | Üretim süreci, toplanan köklerin topraktan arındırılmasıyla başlar.
+zerdecal-tane | p | Kuruyan kökler, hijyen standartlarına uygun tesislerde temizlenir ve dış kabukları arındırılır.
+zerdecal-toz | u | Yemeğin rengini güçlendirirken aromayı hafifçe zenginleştirir.
+karabiber-tane | p | Kurutulan karabiber taneleri, hijyen standartlarına uygun üretim tesislerinde yabancı maddelerden arındırılır.
+keciboynuzu-tane | p | Toz ve yabancı maddelerden arındırma
+zeytinli-borek | p | Yeşil zeytinler çekirdeklerinden arındırılır ve acılığı giderilir
+kabak-cekirdek-ozel-xl | p | Taş ve yabancı maddelerden arındırma
+sumak-eksisi | p | Taneler temizlenerek yabancı maddelerden arındırılır
+sucuk-baharati | p | Yabancı maddelerden arındırılarak elenir
+kaju-firinda-kavrulmus-kabuksuz-xl | p | Taneler elenerek yabancı maddelerden arındırılır
+pilavlik-yer-fistigi | p | Taş ve yabancı maddelerden arındırma
+file-badem | u | Kahvaltıda ve salatada da işe yarar.
+hibiskus | u | Elma kurusu eklemek ekşiliği yumuşatır.
+kusburnu | p | Meyve kırılınca bu tüyler suya geçer ve süzülmeden içilirse boğazı kaşındırır.
+kirmizi-cin-biber-kurusu | u | Turşu kavanozuna bir iki biber eklemek turşuya acılık verir.
+salata-baharati | p | Böylece salataya baharatları tek tek eklemek yerine tek kaşıkla dengeli bir tat verilir.
+sarimsak-tozu | u | Sarımsak tozu en çok harca ve marinasyona eşit dağılması gereken tariflerde işe yarar.
+asma-yapragi | p | Damarlı yüzü içe gelecek şekilde yaprağı açın, sapını kesin, harcı sap tarafına koyup sarın.
+tatli-i̇sot | desc | Erken hasat zeytinyağı ve çok az tuzla hazırlıyor, aflatoksin analizi yaptırıyoruz.

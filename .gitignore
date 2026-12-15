@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.claude/
+.env*
+# Karışım oranları ve özgün dosyalar: repoya girmez
+gizli/
+# Müşteri yorumları (ad, telefon, sipariş no) içeren yedekler: repoya girmez
+almacipazari-seo/mukerrer-kardes-urunler-2026-11-30.json
+almacipazari-seo/yedek-mukerrer-2-2026-11-30.json
+almacipazari-seo/yedek-mukerrer-taslaklar-2026-11-30.json
+almacipazari-seo/yedek-peynir-teblig-oncesi-metafield-2026-12-01.json

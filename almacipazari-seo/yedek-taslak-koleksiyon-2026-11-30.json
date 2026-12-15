@@ -1,0 +1,635 @@
+[
+ {
+  "id": "gid://shopify/Product/10251323015468",
+  "handle": "beyaz-karabiber",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326652716",
+  "handle": "yesil-karabiber",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "baharat"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323179308",
+  "handle": "cemen-otu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324129580",
+  "handle": "isirgan-tohumu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323244844",
+  "handle": "chia-tohumu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325243692",
+  "handle": "mahlep-tane",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325866284",
+  "handle": "sarimsak-tozu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326030124",
+  "handle": "sogan-tozu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324358956",
+  "handle": "kabuk-tarcin",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324391724",
+  "handle": "seylan-tarcini-kabuk",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324522796",
+  "handle": "kakule",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325604140",
+  "handle": "mor-reyhan",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251322753324",
+  "handle": "altin-otu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323834668",
+  "handle": "hibiskus",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325047084",
+  "handle": "lavanta",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325636908",
+  "handle": "mor-reyhan-cayi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324981548",
+  "handle": "kusburnu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323670828",
+  "handle": "file-badem",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325341996",
+  "handle": "makadamya-findigi-kabuklu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325735212",
+  "handle": "pikan-cevizi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324719404",
+  "handle": "kirik-leblebi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9321742237996",
+  "handle": "kabak-cekirdegi-cig",
+  "status": "DRAFT",
+  "tags": [
+   "Kuruyemişler"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "kuruyemisler"
+    },
+    {
+     "handle": "cerez"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327274852652",
+  "handle": "kabak-cekirdegi-super-secme",
+  "status": "DRAFT",
+  "tags": [
+   "Kuruyemişler"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "kuruyemisler"
+    },
+    {
+     "handle": "cerez"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327274754348",
+  "handle": "findikici-kavrulmus-pikola",
+  "status": "DRAFT",
+  "tags": [
+   "Kuruyemişler"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "cerez"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327277146412",
+  "handle": "incir-naturel",
+  "status": "DRAFT",
+  "tags": [
+   "Kurumeyveler"
+  ],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327277736236",
+  "handle": "kayisi-sari-klasik",
+  "status": "DRAFT",
+  "tags": [
+   "Kurumeyveler"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "kuru-meyveler"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251322884396",
+  "handle": "bakla",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251322949932",
+  "handle": "basmati-pirinc",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324653868",
+  "handle": "kinoa",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325899052",
+  "handle": "sehriyeli-bulgur",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9321742729516",
+  "handle": "bugday-hediklik",
+  "status": "DRAFT",
+  "tags": [
+   "Bakliyatlar"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "bakliyat"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9321742991660",
+  "handle": "bulgur-pilavlik-kepekli-tam-bugday",
+  "status": "DRAFT",
+  "tags": [
+   "Bakliyatlar"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "bakliyatlar"
+    },
+    {
+     "handle": "bakliyat"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323900204",
+  "handle": "himalaya-tuzu-iri",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326259500",
+  "handle": "himalaya-tuzu-toz",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326062892",
+  "handle": "sut-tozu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325079852",
+  "handle": "leblebi-sekeri",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327285240108",
+  "handle": "kizamik-sekeri",
+  "status": "DRAFT",
+  "tags": [
+   "Baharatlar"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "baharat"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327281307948",
+  "handle": "turk-cayi-mayis-ozel-hasat-500-gr",
+  "status": "DRAFT",
+  "tags": [
+   "Çaylar"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "caylar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9321745842476",
+  "handle": "occe-mucver-kizartma",
+  "status": "DRAFT",
+  "tags": [
+   "Yöresel Yemekler"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "yemekler"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323506988",
+  "handle": "dil-peyniri",
+  "status": "DRAFT",
+  "tags": [
+   "Şarkuteri"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "sarkuteri"
+    },
+    {
+     "handle": "sarkuteri-1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/9327273050412",
+  "handle": "antep-fistik-kiracagi-sari-dokme",
+  "status": "DRAFT",
+  "tags": [
+   "Antep Fıstıkları"
+  ],
+  "collections": {
+   "nodes": [
+    {
+     "handle": "cerez"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324784940",
+  "handle": "kirmizi-karabiber",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326357804",
+  "handle": "uzum-cekirdegi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325276460",
+  "handle": "makadamya-findigi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325374764",
+  "handle": "menengic",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251324227884",
+  "handle": "kabak-cekirdegi-ici",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323343148",
+  "handle": "cir-kayisi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10254902722860",
+  "handle": "uzum-salkim",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325964588",
+  "handle": "sivri-biber-salcasi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326554412",
+  "handle": "yaprak-helva",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325145388",
+  "handle": "leblebili-yaprak-helva",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326128428",
+  "handle": "suzme-cicek-bali",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323441452",
+  "handle": "corek-otu-bali",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325440300",
+  "handle": "menengic-kahvesi-toz",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325505836",
+  "handle": "menengic-kahvesi-macun",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325210924",
+  "handle": "lor-boregi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323736364",
+  "handle": "fistikli-sekerli-borek",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323539756",
+  "handle": "eksili-ufak-kofte",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251323769132",
+  "handle": "havuclu-tursu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251325538604",
+  "handle": "kirmizi-cin-biber-kurusu",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/10251326488876",
+  "handle": "asma-yapragi",
+  "status": "DRAFT",
+  "tags": [],
+  "collections": {
+   "nodes": []
+  }
+ }
+]

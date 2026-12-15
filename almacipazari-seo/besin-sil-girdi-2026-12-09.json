@@ -1,0 +1,622 @@
+[
+ {
+  "ownerId": "gid://shopify/Product/9321741713708",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321741746476",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321741812012",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321742106924",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321742401836",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321742795052",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321742860588",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321742926124",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743057196",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743122732",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743253804",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743384876",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743417644",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743581484",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743647020",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743712556",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743778092",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743810860",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743909164",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321743974700",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321744040236",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321744826668",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321744892204",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321745187116",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321745875244",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327270330668",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327270527276",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327270658348",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272132908",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272231212",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272329516",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272395052",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272493356",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272591660",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272689964",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272821036",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327272886572",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273017644",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273214252",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273279788",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273443628",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273574700",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327273804076",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327275475244",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276196140",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276327212",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276425516",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276556588",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276884268",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327276917036",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277048108",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277375788",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277539628",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277572396",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277736236",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277834540",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327277965612",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278096684",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278129452",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278227756",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278424364",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278620972",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327278850348",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327280849196",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281013036",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281144108",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281307948",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281406252",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281570092",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281701164",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281832236",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282192684",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282520364",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282585900",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282684204",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282749740",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282815276",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327282946348",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283011884",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283241260",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283274028",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283405100",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283503404",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283601708",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283667244",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283929388",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327283994924",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284093228",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284257068",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284388140",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284453676",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284683052",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327284814124",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327285010732",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327285141804",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327285338412",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327285600556",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327285797164",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327286059308",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327286157612",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327286386988",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327286616364",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327286812972",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327287206188",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327287370028",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327287533868",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327287632172",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327287828780",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327288221996",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327288877356",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327289106732",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327290974508",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327291236652",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9658756071724",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9670240043308",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9760711770412",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9813081096492",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9975497949484",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/10111118573868",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/10210145698092",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/10245123899692",
+  "namespace": "custom",
+  "key": "nutritions"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9321744367916",
+  "namespace": "custom",
+  "key": "nutritional_info"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327280849196",
+  "namespace": "custom",
+  "key": "nutritional_info"
+ },
+ {
+  "ownerId": "gid://shopify/Product/9327281832236",
+  "namespace": "custom",
+  "key": "nutritional_info"
+ }
+]

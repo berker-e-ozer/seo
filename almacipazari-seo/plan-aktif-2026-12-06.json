@@ -1,0 +1,1527 @@
+{
+ "altin-otu": {
+  "id": "gid://shopify/Product/10251322753324",
+  "title": "Altın Otu",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Demet",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "antep-fistik-kiracagi-sari-dokme": {
+  "id": "gid://shopify/Product/9327273050412",
+  "title": "Antep Fıstık Kıracağı (Pirinç Döküm)",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Adet",
+    "fiyat": 500,
+    "stok": 100
+   }
+  ]
+ },
+ "lahmacun-narli-soganli": {
+  "id": "gid://shopify/Product/9321745318188",
+  "title": "Antep Usulü Nar Ekşili Soğanlı Lahmacun",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "Tekli Paket (15 Adet) / Acılı",
+    "fiyat": 2300,
+    "stok": 92
+   },
+   {
+    "v": "Tekli Paket (15 Adet) / Acısız",
+    "fiyat": 2300,
+    "stok": 93
+   }
+  ]
+ },
+ "asma-yapragi": {
+  "id": "gid://shopify/Product/10251326488876",
+  "title": "Asma Yaprağı",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "Vakumlu Paket (500 Gr)",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "ay-cekirdek-siyah-tuzlu-dakota-xl": {
+  "id": "gid://shopify/Product/10251324621100",
+  "title": "Ay Çekirdek Siyah Tuzlu, Dakota XL",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 300,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 150,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 75,
+    "stok": 100
+   }
+  ]
+ },
+ "ay-cekirdegi-ici-cig": {
+  "id": "gid://shopify/Product/10251322818860",
+  "title": "Ay Çekirdeği İçi Çiğ",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 400,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 225,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 115,
+    "stok": 100
+   }
+  ]
+ },
+ "bademici-cig-kabuksuz": {
+  "id": "gid://shopify/Product/10251324457260",
+  "title": "Bademiçi Çiğ Kabuksuz",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1250,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 625,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 320,
+    "stok": 100
+   }
+  ]
+ },
+ "basmati-pirinc": {
+  "id": "gid://shopify/Product/10251322949932",
+  "title": "Basmati Pirinç",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "beyaz-karabiber": {
+  "id": "gid://shopify/Product/10251323015468",
+  "title": "Beyaz Karabiber",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "biber-salca-aci-kavanoz": {
+  "id": "gid://shopify/Product/10251323048236",
+  "title": "Biber Salça Acı (Cam Kavanoz)",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1.1 Kg",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "biber-salca-tatli-kavanoz": {
+  "id": "gid://shopify/Product/15469593133356",
+  "title": "Biber Salça Tatlı (Cam Kavanoz)",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1.1 Kg",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "bulgur-pilavlik-kepekli-tam-bugday": {
+  "id": "gid://shopify/Product/9321742991660",
+  "title": "Bulgur Pilavlık Kepekli Tam Buğday",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "bugday": {
+  "id": "gid://shopify/Product/10251323113772",
+  "title": "Buğday",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 99,
+    "stok": 100
+   }
+  ]
+ },
+ "bugday-hediklik": {
+  "id": "gid://shopify/Product/9321742729516",
+  "title": "Buğday Hediklik",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "chia-tohumu": {
+  "id": "gid://shopify/Product/10251323244844",
+  "title": "Chia Tohumu",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 250,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 125,
+    "stok": 100
+   }
+  ]
+ },
+ "dil-peyniri": {
+  "id": "gid://shopify/Product/10251323506988",
+  "title": "Dil Peyniri",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "eksili-ufak-kofte": {
+  "id": "gid://shopify/Product/10251323539756",
+  "title": "Ekşili Ufak Köfte",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1300,
+    "stok": 100
+   }
+  ]
+ },
+ "eski-kasar-peyniri-2-yillik": {
+  "id": "gid://shopify/Product/10251323605292",
+  "title": "Eski Kaşar Peyniri (2 Yıllık)",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "file-badem": {
+  "id": "gid://shopify/Product/10251323670828",
+  "title": "File Badem",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1250,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 625,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 320,
+    "stok": 100
+   }
+  ]
+ },
+ "findikici-kavrulmus-pikola": {
+  "id": "gid://shopify/Product/9327274754348",
+  "title": "Fındıkiçi Kavrulmuş Pikola",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "fistikli-sekerli-borek": {
+  "id": "gid://shopify/Product/10251323736364",
+  "title": "Fıstıklı Şekerli Börek",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "Paket (20 Adet)",
+    "fiyat": 2300,
+    "stok": 100
+   }
+  ]
+ },
+ "havuclu-tursu": {
+  "id": "gid://shopify/Product/10251323769132",
+  "title": "Havuçlu Turşu",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "3.5 L",
+    "fiyat": 750,
+    "stok": 100
+   }
+  ]
+ },
+ "hibiskus": {
+  "id": "gid://shopify/Product/10251323834668",
+  "title": "Hibiskus",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 600,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 300,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 150,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 90,
+    "stok": 100
+   }
+  ]
+ },
+ "himalaya-tuzu-toz": {
+  "id": "gid://shopify/Product/10251326259500",
+  "title": "Himalaya Tuzu Toz",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 150,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 75,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 40,
+    "stok": 100
+   }
+  ]
+ },
+ "himalaya-tuzu-iri": {
+  "id": "gid://shopify/Product/10251323900204",
+  "title": "Himalaya Tuzu İri",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 150,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 75,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 40,
+    "stok": 100
+   }
+  ]
+ },
+ "hurma-medine-mebrum-kucuk": {
+  "id": "gid://shopify/Product/10251323965740",
+  "title": "Hurma Medine Mebrum Küçük",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "hurma-medjul-ozel": {
+  "id": "gid://shopify/Product/10251324031276",
+  "title": "Hurma Medjul Özel",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "isirgan-tohumu": {
+  "id": "gid://shopify/Product/10251324129580",
+  "title": "Isırgan Tohumu",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kabak-cekirdegi-super-secme": {
+  "id": "gid://shopify/Product/9327274852652",
+  "title": "Kabak Çekirdeği Süper Seçme",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg / Kavrulmuş ve Tuzlu",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr / Kavrulmuş ve Tuzlu",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "1 Kg / Kavrulmuş ve Tuzsuz",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "1 Kg / Çiğ",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr / Kavrulmuş ve Tuzsuz",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr / Çiğ",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kabak-cekirdegi-cig": {
+  "id": "gid://shopify/Product/9321742237996",
+  "title": "Kabak Çekirdeği Çiğ",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kabak-cekirdegi-ici": {
+  "id": "gid://shopify/Product/10251324227884",
+  "title": "Kabak Çekirdeği İçi",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 600,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 310,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 160,
+    "stok": 100
+   }
+  ]
+ },
+ "makadamya-findigi-kabuklu": {
+  "id": "gid://shopify/Product/10251325341996",
+  "title": "Kabuklu Makadamya Fındığı",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kakule": {
+  "id": "gid://shopify/Product/10251324522796",
+  "title": "Kakule",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 4000,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 2000,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "kayisi-sari-klasik": {
+  "id": "gid://shopify/Product/9327277736236",
+  "title": "Kayısı Sarı Klasik",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kinoa": {
+  "id": "gid://shopify/Product/10251324653868",
+  "title": "Kinoa",
+  "aktif": true,
+  "yeni": [
+   "500 Gr",
+   "250 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 250,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 125,
+    "stok": 100
+   }
+  ]
+ },
+ "bakla": {
+  "id": "gid://shopify/Product/10251322884396",
+  "title": "Kuru Bakla",
+  "aktif": true,
+  "yeni": [
+   "500 Gr",
+   "250 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 120,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 60,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 30,
+    "stok": 100
+   }
+  ]
+ },
+ "kusburnu": {
+  "id": "gid://shopify/Product/10251324981548",
+  "title": "Kuşburnu",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 260,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 140,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 75,
+    "stok": 100
+   }
+  ]
+ },
+ "kirmizi-cin-biber-kurusu": {
+  "id": "gid://shopify/Product/10251325538604",
+  "title": "Kırmızı Cin Biber Kurusu",
+  "aktif": true,
+  "yeni": [
+   "1 İp"
+  ],
+  "silinecek": [
+   "1 Kg",
+   "500 Gr",
+   "250 Gr",
+   "100 Gr"
+  ],
+  "satir": [
+   {
+    "v": "1 İp",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "kirmizi-karabiber": {
+  "id": "gid://shopify/Product/10251324784940",
+  "title": "Kırmızı Karabiber",
+  "aktif": true,
+  "yeni": [
+   "100 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 3500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 1800,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "kirik-leblebi": {
+  "id": "gid://shopify/Product/10251324719404",
+  "title": "Kırık Leblebi",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 200,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 100,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 60,
+    "stok": 100
+   }
+  ]
+ },
+ "lavanta": {
+  "id": "gid://shopify/Product/10251325047084",
+  "title": "Lavanta",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1200,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 650,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 330,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 185,
+    "stok": 100
+   }
+  ]
+ },
+ "leblebi-sekeri": {
+  "id": "gid://shopify/Product/10251325079852",
+  "title": "Leblebi Şekeri",
+  "aktif": true,
+  "yeni": [
+   "250 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 400,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 225,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 130,
+    "stok": 100
+   }
+  ]
+ },
+ "lor-boregi": {
+  "id": "gid://shopify/Product/10251325210924",
+  "title": "Lor Böreği",
+  "aktif": true,
+  "yeni": [
+   "Paket (20 Adet) / Acılı",
+   "Paket (20 Adet) / Acısız"
+  ],
+  "silinecek": [
+   "Paket (20 Adet)"
+  ],
+  "satir": [
+   {
+    "v": "Paket (20 Adet) / Acılı",
+    "fiyat": 1750,
+    "stok": 100
+   },
+   {
+    "v": "Paket (20 Adet) / Acısız",
+    "fiyat": 1750,
+    "stok": 100
+   }
+  ]
+ },
+ "luks-karisik-cerez": {
+  "id": "gid://shopify/Product/10251324555564",
+  "title": "Lüks Karışık Çerez",
+  "aktif": true,
+  "yeni": [
+   "250 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 800,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 410,
+    "stok": 100
+   }
+  ]
+ },
+ "mahlep-tane": {
+  "id": "gid://shopify/Product/10251325243692",
+  "title": "Mahlep Tane",
+  "aktif": true,
+  "yeni": [
+   "100 Gr"
+  ],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 3500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 2000,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "makadamya-findigi": {
+  "id": "gid://shopify/Product/10251325276460",
+  "title": "Makadamya Fındığı İçi",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "menengic": {
+  "id": "gid://shopify/Product/10251325374764",
+  "title": "Menengiç",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 475,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 240,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 150,
+    "stok": 100
+   }
+  ]
+ },
+ "menengic-kahvesi-macun": {
+  "id": "gid://shopify/Product/10251325505836",
+  "title": "Menengiç Kahvesi Macun",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kavanoz (630 Gr)",
+    "fiyat": 600,
+    "stok": 100
+   }
+  ]
+ },
+ "mor-reyhan": {
+  "id": "gid://shopify/Product/10251325604140",
+  "title": "Mor Reyhan",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1750,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 600,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 200,
+    "stok": 100
+   }
+  ]
+ },
+ "mor-reyhan-cayi": {
+  "id": "gid://shopify/Product/10251325636908",
+  "title": "Mor Reyhan Çayı",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 1750,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 600,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 200,
+    "stok": 100
+   }
+  ]
+ },
+ "pikan-cevizi": {
+  "id": "gid://shopify/Product/10251325735212",
+  "title": "Pikan Cevizi",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "uzum-salkim": {
+  "id": "gid://shopify/Product/10254902722860",
+  "title": "Salkım Kuru Üzüm",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "sarimsak-tozu": {
+  "id": "gid://shopify/Product/10251325866284",
+  "title": "Sarımsak Tozu",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 275,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 150,
+    "stok": 100
+   }
+  ]
+ },
+ "seylan-tarcini-kabuk": {
+  "id": "gid://shopify/Product/10251324391724",
+  "title": "Seylan Tarçını Kabuk",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 3500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 2000,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "sivri-biber-salcasi": {
+  "id": "gid://shopify/Product/10251325964588",
+  "title": "Sivri Biber Salçası",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg / Acı",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr / Acı",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "1 Kg / Tatlı",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr / Tatlı",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "sogan-tozu": {
+  "id": "gid://shopify/Product/10251326030124",
+  "title": "Soğan Tozu",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 275,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 150,
+    "stok": 100
+   }
+  ]
+ },
+ "suzme-cicek-bali": {
+  "id": "gid://shopify/Product/10251326128428",
+  "title": "Süzme Çiçek Balı",
+  "aktif": true,
+  "yeni": [
+   "1 Kavanoz (1 Kg)"
+  ],
+  "silinecek": [
+   "1 Kavanoz (630 Gr)"
+  ],
+  "satir": [
+   {
+    "v": "1 Kavanoz (1 Kg)",
+    "fiyat": 2000,
+    "stok": 100
+   }
+  ]
+ },
+ "sut-tozu": {
+  "id": "gid://shopify/Product/10251326062892",
+  "title": "Tam Yağlı Süt Tozu",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "kabuk-tarcin": {
+  "id": "gid://shopify/Product/10251324358956",
+  "title": "Tarçın Kabuk",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 800,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 410,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 225,
+    "stok": 100
+   },
+   {
+    "v": "100 Gr",
+    "fiyat": 100,
+    "stok": 100
+   }
+  ]
+ },
+ "turk-cayi-mayis-ozel-hasat-500-gr": {
+  "id": "gid://shopify/Product/9327281307948",
+  "title": "Türk Çayı Mayıs Özel Hasat",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "Paket (500 gr)",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "yer-fistigi-ici-kavrulmus-az-tuzlu": {
+  "id": "gid://shopify/Product/10251326619948",
+  "title": "Yer Fıstığı İçi Kavrulmuş, Az Tuzlu",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "yesil-karabiber": {
+  "id": "gid://shopify/Product/10251326652716",
+  "title": "Yeşil Karabiber",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": 3500,
+    "stok": 100
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": 1800,
+    "stok": 100
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": 1000,
+    "stok": 100
+   }
+  ]
+ },
+ "yesil-zeytin-cekirdekli": {
+  "id": "gid://shopify/Product/10251326718252",
+  "title": "Yeşil Zeytin Çekirdekli (Acı Suyunda)",
+  "aktif": true,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 L",
+    "fiyat": 400,
+    "stok": 100
+   }
+  ]
+ },
+ "cemen-otu": {
+  "id": "gid://shopify/Product/10251323179308",
+  "title": "Çemen Otu",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "cir-kayisi": {
+  "id": "gid://shopify/Product/10251323343148",
+  "title": "Çir Kayısı",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "corek-otu-bali": {
+  "id": "gid://shopify/Product/10251323441452",
+  "title": "Çörek Otu Balı",
+  "aktif": true,
+  "yeni": [
+   "1 Kavanoz (900 Gr)"
+  ],
+  "silinecek": [
+   "1 Kavanoz (630 Gr)"
+  ],
+  "satir": [
+   {
+    "v": "1 Kavanoz (900 Gr)",
+    "fiyat": 3000,
+    "stok": 100
+   }
+  ]
+ },
+ "uzum-cekirdegi": {
+  "id": "gid://shopify/Product/10251326357804",
+  "title": "Üzüm Çekirdeği",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "250 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "incir-naturel": {
+  "id": "gid://shopify/Product/9327277146412",
+  "title": "İncir Naturel",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ },
+ "sehriyeli-bulgur": {
+  "id": "gid://shopify/Product/10251325899052",
+  "title": "Şehriyeli Bulgur",
+  "aktif": false,
+  "yeni": [],
+  "silinecek": [],
+  "satir": [
+   {
+    "v": "1 Kg",
+    "fiyat": null,
+    "stok": null
+   },
+   {
+    "v": "500 Gr",
+    "fiyat": null,
+    "stok": null
+   }
+  ]
+ }
+}

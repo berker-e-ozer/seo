@@ -1,0 +1,10 @@
+{
+ "not": "Aktif 'Antep Usulü Lahmacun' (gid://shopify/Product/9327289270572) varyantları, Tür seçeneği kaldırılmadan önce (2026-11-30). Tüm varyantlarda SKU boş, karşılaştırma fiyatı yok, vergi var, stok takibi açık, DENY, ağırlık 0.",
+ "options": {"Adet": ["Tekli Paket (15 Adet)"], "Tat": ["Acılı", "Acısız"], "Tür (ProductOption/12021650293036)": ["Klasik (ProductOptionValue/4099581215020)", "Nar Ekşili Soğanlı (ProductOptionValue/4099581247788)"]},
+ "variants": [
+  {"id": "gid://shopify/ProductVariant/49802624860460", "title": "Tekli Paket (15 Adet) / Acılı / Klasik", "price": "2300.00", "stok": 73},
+  {"id": "gid://shopify/ProductVariant/49802624893228", "title": "Tekli Paket (15 Adet) / Acılı / Nar Ekşili Soğanlı", "price": "2300.00", "stok": 92},
+  {"id": "gid://shopify/ProductVariant/49802624925996", "title": "Tekli Paket (15 Adet) / Acısız / Klasik", "price": "2300.00", "stok": 66},
+  {"id": "gid://shopify/ProductVariant/49802624958764", "title": "Tekli Paket (15 Adet) / Acısız / Nar Ekşili Soğanlı", "price": "2300.00", "stok": 94}
+ ]
+}

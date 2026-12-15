@@ -1,0 +1,25 @@
+mf00 ok
+mf01 ok
+mf02 ok
+mf03 ok
+mf04 ok
+mf05 ok (ucu-bir-arada typo; dogrulamada duzelt)
+mf06 ok
+mf07 ok
+mf08 ok
+mf09 ok
+mf10 ok
+mf11 ok (biberiye typo aramanin; dogrulamada duzelt)
+mf12 ok
+DURDU 2026-12-10: kullanim limiti. Kalan: mf13-mf20, urun.json (82), alt.json (103), dogrulama (mf05 ucu-bir-arada + mf11 biberiye 'aramanin' kontrol)
+mf13 ok
+mf14 ok
+mf15 ok
+mf16 ok
+mf17 ok
+mf18 ok
+mf19 ok
+mf20 ok
+mf21 (duzeltme) ok; urun.json 82 ok
+alt 102 ok; geri okuma: fark yalniz nbsp
+BITTI 2026-12-10: canli tarama 274 sayfa temiz
